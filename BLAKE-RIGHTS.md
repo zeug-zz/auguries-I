@@ -19,7 +19,8 @@ the edition URLs, retrieval date, and source notes.
   and
   [*The Mental Traveller*](https://en.wikisource.org/wiki/The_Pickering_Manuscript/The_Mental_Traveller)
   subpages are the cited transcriptions; their opening lines were checked
-  against the corresponding corpus passages.
+  against the corresponding corpus passages. This was not a complete,
+  independent line-by-line collation of the corpus.
 
 The Wikisource passages are credited to Wikisource contributors. Any
 copyrightable editorial contributions made by those contributors are subject
@@ -32,5 +33,6 @@ This note documents the rights basis and provenance for the included corpus
 only. It is not a license for the edition, does not relicense the corpus or
 other files, and makes no claim about rights in any unrelated third-party
 material. Code and editorial licensing remain governed by their own scoped
-approvals and notices; see [LICENSE.md](LICENSE.md). Publication remains
-subject to the remaining release review and verification gates.
+notices; see [LICENSE.md](LICENSE.md). Publication as v1.0.0 on 20 December
+2026 does not broaden those rights or imply any additional verification beyond
+the source and checks described here.

@@ -3,6 +3,7 @@
 *A structured improvisation for room, collaborators, and Euterpe*
 
 **Malcolm Riddoch & Euterpe LLM**  
+**Version:** v1.0.0 — first published edition · 20 December 2026
 **Duration:** approximately 30 minutes  
 **Premiere:** Noise Lottery, Darkroom, Christchurch · 17 December 2026  
 **With four collaborators**
@@ -83,8 +84,7 @@ The stereo room-mic pair feeds local analysis and capture only: no direct feed e
 
 [Blake text sources and rights scope](BLAKE-RIGHTS.md).
 
-[License grants and third-party rights exceptions](LICENSE.md). These scoped
-notices do not authorize publication of this local review stage.
+[License grants and third-party rights exceptions](LICENSE.md).
 
 [Print score (PDF)](score.pdf) · [Standalone collaborator part (PDF)](collaborator.pdf)
 

@@ -31,6 +31,8 @@ this does not relicense Blake's verse or the release. See
 
 ## Version history and citation
 
-- **v1.0.0 — in preparation.** Draft edition; review, rights clearance, and release verification remain prerequisites. Suggested citation, not a published-version claim:
+- **v1.0.0 — first published edition, 20 December 2026.** Cite this edition as:
 
-  > Riddoch, Malcolm, and Euterpe LLM. *Auguries of Noise (Kleromancy I): A Structured Improvisation for Room, Collaborators, and Euterpe*. Version 1.0.0, in preparation, 2026.
+  > Riddoch, Malcolm, and Euterpe LLM. *Auguries of Noise (Kleromancy I): A Structured Improvisation for Room, Collaborators, and Euterpe*. First published edition, v1.0.0, 20 December 2026.
+
+Earlier dated proposals, rehearsal notes, and draft sources above remain historical references, not claims that those drafts were published or that rehearsal observations establish a particular audible result. The 17 December records do not verify the physical kill action; see the specific limits recorded above.

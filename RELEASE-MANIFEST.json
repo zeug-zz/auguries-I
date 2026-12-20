@@ -7,14 +7,14 @@
   "files": [
     {
       "path": "BLAKE-RIGHTS.md",
-      "sha256": "3db96426e500c6ccece2fe26a73a0905df8c107504a7398765eca9f4ecc75b47",
-      "size_bytes": 2104,
+      "sha256": "4eaebe5852e08ae76d2c7dd757b946cf9242fb218b719d64e40373a50a118dfe",
+      "size_bytes": 2237,
       "mode": "0644"
     },
     {
       "path": "LICENSE.md",
-      "sha256": "f0b04c860354a87ab2e28973540cfe22d6cc3ba326b1a11fbc5b4427a867bf2b",
-      "size_bytes": 2967,
+      "sha256": "d798747b805341f1febb2250637aba176043ab61923783ff04ae2ef8c565dfa2",
+      "size_bytes": 3455,
       "mode": "0644"
     },
     {
@@ -31,8 +31,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "2bebfcd82fd81fabcd458cfcc9b4804ddd5154ce1256b66e3bc0af574a150b9d",
-      "size_bytes": 8738,
+      "sha256": "a8931c30538d9828f1f672cfce5904314a988663e74d2a5db491ed5c57c7a818",
+      "size_bytes": 8728,
       "mode": "0644"
     },
     {
@@ -73,8 +73,8 @@
     },
     {
       "path": "collaborator.pdf",
-      "sha256": "7f833f2a78f7dbe951d282a145d76628323913c48ddf3441c1ae797ca60c3ab8",
-      "size_bytes": 21570,
+      "sha256": "158f4e293f4c8b8c2d48c38cc8ebc1f8a97c34dc358ef0544b89efe191dccd98",
+      "size_bytes": 22321,
       "mode": "0644"
     },
     {
@@ -511,14 +511,14 @@
     },
     {
       "path": "references.md",
-      "sha256": "0e7602f8eafd731d640f40f2fe5139102c71364bf8eb77660f133c36ed70d63d",
-      "size_bytes": 4801,
+      "sha256": "98077d00bff54fc4d87c527667c988ca8b549291bf0728f9bdecd298877a11dd",
+      "size_bytes": 5040,
       "mode": "0644"
     },
     {
       "path": "score.pdf",
-      "sha256": "e1c467306a9d3a81462667568e5f94b3b9bcc221d1bbf9eee1ae18489a9da33b",
-      "size_bytes": 277620,
+      "sha256": "06b1dacbdc73fef5e767cd498d10e5ccd28d6f5122c0f2ca310df8ab37c19c87",
+      "size_bytes": 279213,
       "mode": "0644"
     },
     {
