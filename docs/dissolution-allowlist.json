@@ -1,0 +1,829 @@
+{
+  "schema": "euterpe.macro-allowlist/2",
+  "set_identity": "EUT SET \u00b7 dissolution-studio",
+  "roles": {
+    "drone": "Dissolve \u00b7 Drone",
+    "choir": "Dissolve \u00b7 Choir",
+    "choir_rhythm": "Dissolve \u00b7 Choir Rhythm",
+    "slices_a": "Dissolve \u00b7 Slices A",
+    "slices_b": "Dissolve \u00b7 Slices B",
+    "voice": "Euterpe \u00b7 Vocaliser",
+    "mnemosyne_ring": "Dissolve \u00b7 Mnemosyne ring",
+    "lottery_in": "Auguries \u00b7 Lottery In",
+    "gate_mod": "Dissolve \u00b7 Gate",
+    "resonator_midi": "Dissolve \u00b7 Resonator MIDI",
+    "program_bus": "Auguries \u00b7 Program Bus",
+    "output_tap": "Dissolve \u00b7 Output tap",
+    "slices_audio": "Dissolve \u00b7 Slices",
+    "auguries_choir": "Auguries \u00b7 Choir",
+    "auguries_mnemosyne": "Auguries \u00b7 Mnemosyne",
+    "auguries_voice": "Auguries \u00b7 Voice",
+    "karen": "Euterpe \u00b7 Karen",
+    "auguries_cues": "Auguries \u00b7 Cues",
+    "grain": "Dissolve \u00b7 Grain",
+    "return_reverb": "A-Reverb",
+    "return_delay": "B-Delay"
+  },
+  "device_params": [
+    {
+      "role": "drone",
+      "device": "EQ Eight",
+      "param": "4 Frequency A",
+      "min": 0.53,
+      "max": 0.78,
+      "max_step": 0.08
+    },
+    {
+      "role": "drone",
+      "device": "EQ Eight",
+      "param": "4 Gain A",
+      "min": -15,
+      "max": 0,
+      "max_step": 5
+    },
+    {
+      "role": "voice",
+      "device": "Grain Delay",
+      "param": "Feedback",
+      "min": 0.0,
+      "max": 0.7,
+      "max_step": 0.05
+    },
+    {
+      "role": "mnemosyne_ring",
+      "device": "Grain Delay",
+      "param": "DryWet",
+      "min": 0,
+      "max": 1,
+      "max_step": 0.15
+    },
+    {
+      "role": "mnemosyne_ring",
+      "device": "Grain Delay",
+      "param": "Pitch",
+      "min": -12,
+      "max": 12,
+      "max_step": 3
+    },
+    {
+      "role": "mnemosyne_ring",
+      "device": "Grain Delay",
+      "param": "Spray",
+      "min": 0,
+      "max": 1,
+      "max_step": 0.15
+    },
+    {
+      "role": "mnemosyne_ring",
+      "device": "Grain Delay",
+      "param": "Feedback",
+      "min": 0,
+      "max": 0.5,
+      "max_step": 0.1
+    },
+    {
+      "role": "mnemosyne_ring",
+      "device": "Spectral Resonator",
+      "param": "Decay",
+      "min": 0,
+      "max": 0.6,
+      "max_step": 0.15
+    },
+    {
+      "role": "mnemosyne_ring",
+      "device": "Spectral Resonator",
+      "param": "Transpose",
+      "min": -12,
+      "max": 12,
+      "max_step": 3
+    },
+    {
+      "role": "mnemosyne_ring",
+      "device": "Hybrid Reverb",
+      "param": "Decay",
+      "min": 0,
+      "max": 0.6,
+      "max_step": 0.15
+    },
+    {
+      "role": "mnemosyne_ring",
+      "device": "Hybrid Reverb",
+      "param": "Size",
+      "min": 0,
+      "max": 1,
+      "max_step": 0.15
+    },
+    {
+      "role": "voice",
+      "device": "Spectral Time",
+      "param": "Frozen",
+      "min": 0,
+      "max": 1,
+      "max_step": 1
+    },
+    {
+      "role": "voice",
+      "device": "Hybrid Reverb",
+      "param": "Decay",
+      "min": 0,
+      "max": 1,
+      "max_step": 0.15
+    },
+    {
+      "role": "drone",
+      "device": "Fat Heavy Drone Pad",
+      "param": "Spread",
+      "min": 0,
+      "max": 40,
+      "max_step": 10
+    },
+    {
+      "role": "drone",
+      "device": "Fat Heavy Drone Pad",
+      "param": "Detune",
+      "min": -10,
+      "max": 10,
+      "max_step": 4
+    },
+    {
+      "role": "drone",
+      "device": "Compressor",
+      "param": "Threshold",
+      "min": -36,
+      "max": -12,
+      "max_step": 4
+    },
+    {
+      "role": "auguries_choir",
+      "device": "Hybrid Reverb",
+      "param": "Decay",
+      "min": 0,
+      "max": 0.6,
+      "max_step": 0.15
+    },
+    {
+      "role": "auguries_mnemosyne",
+      "device": "Grain Delay",
+      "param": "DryWet",
+      "min": 0,
+      "max": 1,
+      "max_step": 0.15
+    },
+    {
+      "role": "auguries_mnemosyne",
+      "device": "Grain Delay",
+      "param": "Spray",
+      "min": 0,
+      "max": 1,
+      "max_step": 0.15
+    },
+    {
+      "role": "auguries_mnemosyne",
+      "device": "Grain Delay",
+      "param": "Pitch",
+      "min": -12,
+      "max": 12,
+      "max_step": 3
+    },
+    {
+      "role": "auguries_mnemosyne",
+      "device": "Grain Delay",
+      "param": "Feedback",
+      "min": 0,
+      "max": 0.5,
+      "max_step": 0.1
+    },
+    {
+      "role": "auguries_mnemosyne",
+      "device": "Spectral Resonator",
+      "param": "Decay",
+      "min": 0,
+      "max": 0.6,
+      "max_step": 0.15
+    },
+    {
+      "role": "drone",
+      "device": "Fat Heavy Drone Pad",
+      "param": "Filter Freq",
+      "min": 0.0,
+      "max": 0.6,
+      "max_step": 0.08
+    },
+    {
+      "role": "drone",
+      "device": "Fat Heavy Drone Pad",
+      "param": "Filt < LFO",
+      "min": 0,
+      "max": 20,
+      "max_step": 5
+    },
+    {
+      "role": "drone",
+      "device": "Fat Heavy Drone Pad",
+      "param": "L 1 Rate",
+      "min": 0.05,
+      "max": 0.6,
+      "max_step": 0.15
+    },
+    {
+      "role": "drone",
+      "device": "Fat Heavy Drone Pad",
+      "param": "Shaper Amt",
+      "min": 0,
+      "max": 20,
+      "max_step": 5
+    },
+    {
+      "role": "drone",
+      "device": "Fat Heavy Drone Pad",
+      "param": "Pitch < LFO",
+      "min": 0,
+      "max": 0.25,
+      "max_step": 0.08
+    },
+    {
+      "role": "return_reverb",
+      "device": "Reverb",
+      "param": "Decay Time",
+      "min": 0.0,
+      "max": 0.5,
+      "max_step": 0.1
+    },
+    {
+      "role": "return_reverb",
+      "device": "Reverb",
+      "param": "Room Size",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.1
+    },
+    {
+      "role": "return_reverb",
+      "device": "Reverb",
+      "param": "Dry/Wet",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "return_delay",
+      "device": "Delay",
+      "param": "Feedback",
+      "min": 0.0,
+      "max": 0.5,
+      "max_step": 0.1
+    },
+    {
+      "role": "return_delay",
+      "device": "Delay",
+      "param": "Dry/Wet",
+      "min": 0.0,
+      "max": 0.7,
+      "max_step": 0.15
+    },
+    {
+      "role": "drone",
+      "device": "Fat Heavy Drone Pad",
+      "param": "Filter Res",
+      "min": 0,
+      "max": 0.5,
+      "max_step": 0.1
+    },
+    {
+      "role": "drone",
+      "device": "Fat Heavy Drone Pad",
+      "param": "Filter Drive",
+      "min": 0,
+      "max": 4,
+      "max_step": 1
+    },
+    {
+      "role": "drone",
+      "device": "Fat Heavy Drone Pad",
+      "param": "Ve Attack",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "drone",
+      "device": "Fat Heavy Drone Pad",
+      "param": "Ve Release",
+      "min": 0,
+      "max": 0.9,
+      "max_step": 0.15
+    },
+    {
+      "role": "choir",
+      "device": "Sampler",
+      "param": "Sample Selector",
+      "min": 0,
+      "max": 127,
+      "max_step": 127
+    },
+    {
+      "role": "choir",
+      "device": "Sampler",
+      "param": "Filter Freq",
+      "min": 0.2,
+      "max": 1,
+      "max_step": 0.1
+    },
+    {
+      "role": "choir",
+      "device": "Sampler",
+      "param": "Filter Res",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.1
+    },
+    {
+      "role": "choir",
+      "device": "Sampler",
+      "param": "Ve Attack",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "choir",
+      "device": "Sampler",
+      "param": "Ve Release",
+      "min": 0,
+      "max": 0.9,
+      "max_step": 0.15
+    },
+    {
+      "role": "choir_rhythm",
+      "device": "Sampler",
+      "param": "Sample Selector",
+      "min": 0,
+      "max": 127,
+      "max_step": 127
+    },
+    {
+      "role": "choir_rhythm",
+      "device": "Sampler",
+      "param": "Filter Freq",
+      "min": 0.2,
+      "max": 1,
+      "max_step": 0.1
+    },
+    {
+      "role": "choir_rhythm",
+      "device": "Sampler",
+      "param": "Ve Attack",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "choir_rhythm",
+      "device": "Sampler",
+      "param": "Ve Release",
+      "min": 0,
+      "max": 0.9,
+      "max_step": 0.15
+    },
+    {
+      "role": "slices_a",
+      "device": "Simpler",
+      "param": "Filter Freq",
+      "min": 0.2,
+      "max": 1,
+      "max_step": 0.1
+    },
+    {
+      "role": "slices_a",
+      "device": "Simpler",
+      "param": "Filter Res",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.1
+    },
+    {
+      "role": "slices_a",
+      "device": "Simpler",
+      "param": "Ve Attack",
+      "min": 0,
+      "max": 0.6,
+      "max_step": 0.15
+    },
+    {
+      "role": "slices_a",
+      "device": "Simpler",
+      "param": "Ve Release",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "slices_b",
+      "device": "Simpler",
+      "param": "Filter Freq",
+      "min": 0.2,
+      "max": 1,
+      "max_step": 0.1
+    },
+    {
+      "role": "slices_b",
+      "device": "Simpler",
+      "param": "Filter Res",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.1
+    },
+    {
+      "role": "slices_b",
+      "device": "Simpler",
+      "param": "Ve Attack",
+      "min": 0,
+      "max": 0.6,
+      "max_step": 0.15
+    },
+    {
+      "role": "slices_b",
+      "device": "Simpler",
+      "param": "Ve Release",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "grain",
+      "device": "Simpler",
+      "param": "Filter Freq",
+      "min": 0.2,
+      "max": 1,
+      "max_step": 0.1
+    },
+    {
+      "role": "grain",
+      "device": "Simpler",
+      "param": "Filter Res",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.1
+    },
+    {
+      "role": "grain",
+      "device": "Simpler",
+      "param": "Ve Attack",
+      "min": 0,
+      "max": 0.6,
+      "max_step": 0.15
+    },
+    {
+      "role": "grain",
+      "device": "Simpler",
+      "param": "Ve Release",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "grain",
+      "device": "Simpler",
+      "param": "S Start",
+      "min": 0,
+      "max": 0.9,
+      "max_step": 0.3
+    },
+    {
+      "role": "grain",
+      "device": "Simpler",
+      "param": "S Length",
+      "min": 0.1,
+      "max": 1,
+      "max_step": 0.3
+    },
+    {
+      "role": "grain",
+      "device": "Simpler",
+      "param": "Transpose",
+      "min": -12,
+      "max": 12,
+      "max_step": 7
+    },
+    {
+      "role": "slices_a",
+      "device": "Simpler",
+      "param": "S Start",
+      "min": 0,
+      "max": 0.9,
+      "max_step": 0.3
+    },
+    {
+      "role": "slices_a",
+      "device": "Simpler",
+      "param": "S Length",
+      "min": 0.1,
+      "max": 1,
+      "max_step": 0.3
+    },
+    {
+      "role": "slices_a",
+      "device": "Simpler",
+      "param": "Transpose",
+      "min": -12,
+      "max": 12,
+      "max_step": 7
+    },
+    {
+      "role": "slices_b",
+      "device": "Simpler",
+      "param": "S Start",
+      "min": 0,
+      "max": 0.9,
+      "max_step": 0.3
+    },
+    {
+      "role": "slices_b",
+      "device": "Simpler",
+      "param": "S Length",
+      "min": 0.1,
+      "max": 1,
+      "max_step": 0.3
+    },
+    {
+      "role": "slices_b",
+      "device": "Simpler",
+      "param": "Transpose",
+      "min": -12,
+      "max": 12,
+      "max_step": 7
+    }
+  ],
+  "sends": [
+    {
+      "role": "voice",
+      "send": "A",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "voice",
+      "send": "B",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "drone",
+      "send": "A",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "drone",
+      "send": "B",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "choir",
+      "send": "A",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "choir_rhythm",
+      "send": "A",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "choir_rhythm",
+      "send": "B",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "slices_a",
+      "send": "A",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "slices_a",
+      "send": "B",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "slices_b",
+      "send": "A",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "slices_b",
+      "send": "B",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "mnemosyne_ring",
+      "send": "A",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "mnemosyne_ring",
+      "send": "B",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "auguries_choir",
+      "send": "A",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "auguries_choir",
+      "send": "B",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "auguries_mnemosyne",
+      "send": "A",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "auguries_mnemosyne",
+      "send": "B",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "auguries_voice",
+      "send": "A",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "auguries_voice",
+      "send": "B",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "grain",
+      "send": "A",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "grain",
+      "send": "B",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    }
+  ],
+  "faders": [
+    {
+      "role": "drone",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "choir",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "choir_rhythm",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "slices_a",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "slices_b",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "voice",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "mnemosyne_ring",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "gate_mod",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "resonator_midi",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "auguries_choir",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "auguries_mnemosyne",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "auguries_voice",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "auguries_cues",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "grain",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    }
+  ],
+  "clip_roles": [
+    "drone",
+    "choir",
+    "choir_rhythm",
+    "slices_a",
+    "slices_b",
+    "voice",
+    "mnemosyne_ring",
+    "gate_mod",
+    "resonator_midi",
+    "auguries_choir",
+    "auguries_mnemosyne",
+    "auguries_voice",
+    "auguries_cues",
+    "grain"
+  ],
+  "rhythm_roles": [
+    "drone",
+    "choir_rhythm",
+    "slices_a",
+    "slices_b",
+    "gate_mod",
+    "resonator_midi",
+    "grain"
+  ],
+  "gestures": {
+    "roles": [
+      "drone",
+      "choir"
+    ],
+    "scene_name": "EUT gestures",
+    "min_beats": 8,
+    "max_beats": 128
+  },
+  "ring": {
+    "role": "mnemosyne_ring",
+    "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "tempo_range": [
+    60.0,
+    180.0
+  ],
+  "fragment_dir": "tmp/dissolution/fragments",
+  "nudge_max": 0.1
+}

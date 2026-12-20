@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title fig-desc" width="170mm" height="141.7mm" viewBox="0 0 720 600">
+  <title id="fig-title">Orchestration and erasure</title>
+  <desc id="fig-desc">Four monochrome lanes show independent score layers changing from articulated material through erosion and cut-up to residue. Pitch marks spread from discrete heights into a cluster and noise; evenly spaced rhythm marks lengthen and disperse; memory windows become fragments and grains; abstract voice units are deleted from left to right before cut-up and breath-like marks. The voice cells contain no quotation.</desc>
+  <rect width="720" height="560" fill="#fff"/>
+  <defs>
+    <marker id="progress-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#000"/>
+    </marker>
+  </defs>
+  <g fill="#000" font-family="sans-serif">
+    <text x="40" y="44" font-size="14" font-weight="700" letter-spacing="2">FIG. II / LAYER BEHAVIOUR</text>
+    <text x="40" y="75" font-family="serif" font-size="30" font-weight="700">Orchestration / erasure</text>
+    <text x="40" y="104" font-size="16">Four independent layers, four different paths to residue.</text>
+    <text x="225" y="151" text-anchor="middle" font-size="15" font-weight="700">ARTICULATED</text>
+    <text x="357" y="151" text-anchor="middle" font-size="15" font-weight="700">ORDERED LOSS</text>
+    <text x="489" y="151" text-anchor="middle" font-size="15" font-weight="700">CUT-UP</text>
+    <text x="621" y="151" text-anchor="middle" font-size="15" font-weight="700">RESIDUE</text>
+    <text x="40" y="210" font-size="15" font-weight="700">PITCH</text>
+    <text x="40" y="280" font-size="15" font-weight="700">RHYTHM</text>
+    <text x="40" y="350" font-size="15" font-weight="700">MEMORY</text>
+    <text x="40" y="420" font-size="15" font-weight="700">VOICE</text>
+  </g>
+  <g fill="none" stroke="#000">
+    <path d="M160 175V450M292 175V450M424 175V450M556 175V450M688 175V450" stroke-width="1" stroke-dasharray="3 5"/>
+    <path d="M40 244H688M40 314H688M40 384H688M40 454H688" stroke-width="1"/>
+    <path d="M162 162H687" stroke-width="1.5" marker-end="url(#progress-arrow)"/>
+  </g>
+  <g fill="none" stroke="#000" stroke-width="1.4">
+    <!-- Pitch: discrete heights, widening cluster, displaced tones, residual noise. -->
+    <path d="M176 198H278M176 207H278M176 216H278"/>
+    <ellipse cx="190" cy="216" rx="5" ry="3" fill="#000"/>
+    <ellipse cx="226" cy="207" rx="5" ry="3" fill="#000"/>
+    <ellipse cx="263" cy="198" rx="5" ry="3" fill="#000"/>
+    <path d="M190 216V202M226 207V193M263 198V184"/>
+    <path d="M308 221H412M308 212H412M308 203H412"/>
+    <ellipse cx="319" cy="220" rx="4" ry="3" fill="#000"/>
+    <ellipse cx="337" cy="209" rx="4" ry="3" fill="#fff"/>
+    <ellipse cx="356" cy="199" rx="4" ry="3" fill="#000"/>
+    <ellipse cx="375" cy="216" rx="4" ry="3" fill="#fff"/>
+    <ellipse cx="397" cy="204" rx="4" ry="3" fill="#000"/>
+    <path d="M445 218H466M475 196H496M503 222H524M531 204H552"/>
+    <ellipse cx="451" cy="218" rx="4" ry="3" fill="#000"/>
+    <ellipse cx="488" cy="196" rx="4" ry="3" fill="#fff"/>
+    <ellipse cx="517" cy="222" rx="4" ry="3" fill="#000"/>
+    <ellipse cx="544" cy="204" rx="4" ry="3" fill="#fff"/>
+    <path d="M581 212L589 205L596 218L604 198L611 215L618 204L626 219L634 202L642 214L650 201L658 217L666 207L678 212"/>
+    <circle cx="595" cy="230" r="2" fill="#000"/>
+    <circle cx="650" cy="188" r="2" fill="#000"/>
+    <!-- Rhythm: regular pulse, lengthening rotations, irregular spacing, sparse grains. -->
+    <path d="M176 277H279M308 277H412M440 277H552M580 277H682" stroke-width="1"/>
+    <path d="M184 267V287M204 267V287M224 267V287M244 267V287M264 267V287"/>
+    <path d="M312 267V287M324 267V287M336 267V287M368 267V287M384 267V287M401 267V287"/>
+    <path d="M448 267V287M471 267V287M505 267V287M518 267V287M549 267V287"/>
+    <path d="M594 267V287M667 267V287"/>
+    <circle cx="615" cy="277" r="2.4" fill="#000"/>
+    <!-- Memory: repeated windows, loss, displacement, grains. -->
+    <g>
+      <rect x="176" y="329" width="23" height="30"/>
+      <rect x="202" y="329" width="23" height="30"/>
+      <rect x="228" y="329" width="23" height="30"/>
+      <rect x="254" y="329" width="23" height="30"/>
+      <path d="M179 344L183 338L187 350L191 341L196 344M205 344L209 338L213 350L217 341L222 344M231 344L235 338L239 350L243 341L248 344M257 344L261 338L265 350L269 341L274 344"/>
+    </g>
+    <path d="M308 329H330V359H308ZM338 329H360V359H338ZM378 329H400V359H378Z"/>
+    <path d="M312 344L316 338L320 350L324 341L329 344M342 344L346 338L350 350L354 341L359 344M382 344L386 338L390 350L394 341L399 344"/>
+    <path d="M445 329H468V359H445ZM486 329H509V359H486ZM527 329H550V359H527Z"/>
+    <path d="M448 344L452 338L456 350L460 341L467 344M489 344L493 338L497 350L501 341L508 344M530 344L534 338L538 350L542 341L549 344"/>
+    <circle cx="596" cy="342" r="2.4" fill="#000"/>
+    <circle cx="613" cy="350" r="2.1" fill="#000"/>
+    <circle cx="636" cy="336" r="2.4" fill="#000"/>
+    <circle cx="662" cy="347" r="1.8" fill="#000"/>
+    <circle cx="678" cy="339" r="1.6" fill="#000"/>
+    <!-- Voice: abstract, unquoted units; ordered crossed cells mark deletion. -->
+    <g>
+      <rect x="174" y="399" width="20" height="34"/>
+      <rect x="196" y="399" width="20" height="34"/>
+      <rect x="218" y="399" width="20" height="34"/>
+      <rect x="240" y="399" width="20" height="34"/>
+      <rect x="262" y="399" width="20" height="34"/>
+      <path d="M178 418H190M200 411V423M222 414L230 422M244 422L250 410M266 416H278"/>
+    </g>
+    <g>
+      <rect x="306" y="399" width="20" height="34"/>
+      <rect x="328" y="399" width="20" height="34"/>
+      <rect x="350" y="399" width="20" height="34"/>
+      <rect x="372" y="399" width="20" height="34"/>
+      <rect x="394" y="399" width="20" height="34"/>
+      <path d="M308 401L324 431M324 401L308 431M330 401L346 431M346 401L330 431"/>
+      <path d="M354 418H366M376 411V423M398 416H410"/>
+    </g>
+    <path d="M444 402H462V430H444ZM476 402H494V430H476ZM512 402H530V430H512ZM542 402H556V430H542Z"/>
+    <path d="M447 419H459M479 413V426M515 409L527 422M545 424L554 407M466 401L471 432M500 401L505 432M534 401L539 432"/>
+    <path d="M584 418C591 406 598 430 605 418S619 406 626 418S640 430 647 418"/>
+    <circle cx="657" cy="410" r="3" fill="#fff"/>
+    <circle cx="672" cy="424" r="2" fill="#000"/>
+  </g>
+  <g fill="#000" font-family="sans-serif" font-size="14">
+    <text x="40" y="493">VOICE key: crossed empty cells are deleted left-to-right.</text>
+    <text x="40" y="516">Surviving units keep their order until cut-up.</text>
+    <text x="40" y="541">Marks are schematic, not measured traces. Voice cells contain no quoted words.</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    {
+      "package": "opencode-gpt-live@0.3.0",
+      "options": {
+        "duck": false,
+        "log": false
+      }
+    }
+  ],
+  "mcp": {
+    "servers": {
+      "ableton": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "ableton-studio-mcp@2.6.1"
+        ],
+        "environment": {
+          "UV_OFFLINE": "1"
+        },
+        "disabled": false
+      }
+    }
+  }
+}

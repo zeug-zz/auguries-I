@@ -1,0 +1,261 @@
+{
+  "schema": "euterpe.macro-allowlist/2",
+  "set_identity": "EUT SET · dissolution-studio",
+  "roles": {
+    "drone": "Drone",
+    "choir": "Choir",
+    "choir_rhythm": "Choir Rhythm",
+    "slices_a": "Slices A",
+    "slices_b": "Slices B",
+    "voice": "Voice",
+    "mnemosyne_ring": "Mnemosyne ring",
+    "lottery_in": "Lottery In",
+    "gate_mod": "Gate/modulation",
+    "resonator_midi": "Resonator MIDI",
+    "program_bus": "Program Bus",
+    "output_tap": "Output tap",
+    "slices_audio": "Dissolve · Slices",
+    "auguries_choir": "Auguries · Choir",
+    "auguries_mnemosyne": "Auguries · Mnemosyne",
+    "auguries_voice": "Auguries · Voice",
+    "karen": "Euterpe · Karen",
+    "auguries_cues": "Auguries · Cues",
+    "grain": "Dissolve · Grain",
+    "return_reverb": "A-Reverb",
+    "return_delay": "B-Delay"
+  },
+  "device_params": [
+    {
+      "role": "drone",
+      "device": "EQ Eight",
+      "param": "4 Frequency A",
+      "min": 0.53,
+      "max": 0.78,
+      "max_step": 0.08
+    },
+    {
+      "role": "drone",
+      "device": "EQ Eight",
+      "param": "4 Gain A",
+      "min": -15,
+      "max": 0,
+      "max_step": 5
+    },
+    {
+      "role": "voice",
+      "device": "Grain Delay",
+      "param": "Feedback",
+      "min": 0.0,
+      "max": 0.7,
+      "max_step": 0.05
+    },
+    {
+      "role": "choir_rhythm",
+      "device": "Sampler",
+      "param": "Sample Selector",
+      "min": 0,
+      "max": 127,
+      "max_step": 127
+    },
+    {
+      "role": "choir_rhythm",
+      "device": "Sampler",
+      "param": "Filter Freq",
+      "min": 0.2,
+      "max": 1,
+      "max_step": 0.1
+    },
+    {
+      "role": "choir_rhythm",
+      "device": "Sampler",
+      "param": "Ve Attack",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "choir_rhythm",
+      "device": "Sampler",
+      "param": "Ve Release",
+      "min": 0,
+      "max": 0.9,
+      "max_step": 0.15
+    },
+    {
+      "role": "return_reverb",
+      "device": "Reverb",
+      "param": "Decay Time",
+      "min": 0.0,
+      "max": 0.5,
+      "max_step": 0.1
+    },
+    {
+      "role": "return_reverb",
+      "device": "Reverb",
+      "param": "Room Size",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.1
+    },
+    {
+      "role": "return_reverb",
+      "device": "Reverb",
+      "param": "Dry/Wet",
+      "min": 0.0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "return_delay",
+      "device": "Delay",
+      "param": "Feedback",
+      "min": 0.0,
+      "max": 0.5,
+      "max_step": 0.1
+    },
+    {
+      "role": "return_delay",
+      "device": "Delay",
+      "param": "Dry/Wet",
+      "min": 0.0,
+      "max": 0.7,
+      "max_step": 0.15
+    }
+  ],
+  "sends": [
+    {
+      "role": "voice",
+      "send": "A",
+      "min": 0.0,
+      "max": 0.6,
+      "max_step": 0.05
+    },
+    {
+      "role": "voice",
+      "send": "B",
+      "min": 0.0,
+      "max": 0.6,
+      "max_step": 0.05
+    },
+    {
+      "role": "voice",
+      "send": "C",
+      "min": 0.0,
+      "max": 0.6,
+      "max_step": 0.05
+    },
+    {
+      "role": "voice",
+      "send": "D",
+      "min": 0.0,
+      "max": 0.6,
+      "max_step": 0.05
+    },
+    {
+      "role": "choir_rhythm",
+      "send": "A",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    },
+    {
+      "role": "choir_rhythm",
+      "send": "B",
+      "min": 0,
+      "max": 0.8,
+      "max_step": 0.15
+    }
+  ],
+  "faders": [
+    {
+      "role": "drone",
+      "ceiling": 0.65,
+      "max_up_step": 0.05
+    },
+    {
+      "role": "choir",
+      "ceiling": 0.65,
+      "max_up_step": 0.05
+    },
+    {
+      "role": "choir_rhythm",
+      "ceiling": 0.8,
+      "max_up_step": 0.1
+    },
+    {
+      "role": "slices_a",
+      "ceiling": 0.65,
+      "max_up_step": 0.05
+    },
+    {
+      "role": "slices_b",
+      "ceiling": 0.65,
+      "max_up_step": 0.05
+    },
+    {
+      "role": "voice",
+      "ceiling": 0.65,
+      "max_up_step": 0.05
+    },
+    {
+      "role": "mnemosyne_ring",
+      "ceiling": 0.65,
+      "max_up_step": 0.05
+    },
+    {
+      "role": "gate_mod",
+      "ceiling": 0.65,
+      "max_up_step": 0.05
+    },
+    {
+      "role": "resonator_midi",
+      "ceiling": 0.65,
+      "max_up_step": 0.05
+    }
+  ],
+  "clip_roles": [
+    "drone",
+    "choir",
+    "choir_rhythm",
+    "slices_a",
+    "slices_b",
+    "voice",
+    "mnemosyne_ring",
+    "gate_mod",
+    "resonator_midi"
+  ],
+  "rhythm_roles": [
+    "drone",
+    "choir_rhythm",
+    "slices_a",
+    "slices_b",
+    "gate_mod",
+    "resonator_midi"
+  ],
+  "gestures": {
+    "roles": [
+      "drone",
+      "choir"
+    ],
+    "scene_name": "EUT gestures",
+    "min_beats": 8,
+    "max_beats": 128
+  },
+  "ring": {
+    "role": "mnemosyne_ring",
+    "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "tempo_range": [
+    60.0,
+    180.0
+  ],
+  "fragment_dir": "tmp/dissolution/fragments",
+  "nudge_max": 0.05
+}

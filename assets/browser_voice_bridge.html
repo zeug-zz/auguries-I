@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"
+    >
+    <title>Euterpe Browser Voice Bridge</title>
+    <link rel="stylesheet" href="/voice-bridge.css">
+    <script src="/voice-bridge.js" defer></script>
+  </head>
+  <body>
+    <main class="console">
+      <header class="page-header">
+        <p class="eyebrow">Euterpe · Local performance console</p>
+        <h1>Browser voice bridge</h1>
+        <p class="intro">
+          Choose one browser voice, audition it, then leave this tab open to
+          receive complete lines from the local bridge.
+        </p>
+        <p id="connection-status" class="connection-status" role="status" aria-live="polite">
+          Connecting to the local bridge…
+        </p>
+      </header>
+
+      <section class="panel" aria-labelledby="voice-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Operator control</p>
+            <h2 id="voice-heading">Voice and readiness</h2>
+          </div>
+          <span id="readiness-indicator" class="readiness-indicator" aria-hidden="true"></span>
+        </div>
+
+        <label for="voice-select">Browser voice</label>
+        <select id="voice-select" autocomplete="off">
+          <option value="">Loading browser voices…</option>
+        </select>
+        <p id="voice-details" class="quiet" aria-live="polite">
+          Select an available voice. The bridge never substitutes another voice.
+        </p>
+
+        <label for="audition-text">Manual audition text</label>
+        <textarea id="audition-text" rows="3" maxlength="2000">This is a voice audition.</textarea>
+        <div class="button-row">
+          <button id="audition-button" type="button" disabled>Audition and enable</button>
+          <button id="reconnect-button" class="secondary-button" type="button">Reconnect</button>
+        </div>
+        <p id="readiness-status" class="readiness-status" role="status" aria-live="polite">
+          Not ready — select and audition an available voice.
+        </p>
+      </section>
+
+      <section class="panel" aria-labelledby="playback-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Shell requests</p>
+            <h2 id="playback-heading">Playback status</h2>
+          </div>
+          <button id="stop-button" class="stop-button" type="button" disabled>Stop</button>
+        </div>
+
+        <div class="status-grid">
+          <div class="status-card">
+            <h3>Current line</h3>
+            <p id="current-status" class="line-state" role="status" aria-live="polite">Idle</p>
+            <p id="current-text" class="line-text"></p>
+          </div>
+          <div class="status-card">
+            <h3>Waiting line</h3>
+            <p id="queued-status" class="line-state" role="status" aria-live="polite">No line queued</p>
+          </div>
+        </div>
+        <p class="quiet">
+          The server owns the one-line queue and the one-second post-completion
+          gap. Stop clears outstanding work; a new line must be requested
+          separately.
+        </p>
+      </section>
+
+      <footer>
+        <p>Use Chrome or Edge on this machine. Verify audio routing separately before performance use.</p>
+      </footer>
+    </main>
+  </body>
+</html>

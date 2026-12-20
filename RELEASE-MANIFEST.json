@@ -1,0 +1,927 @@
+{
+  "schema": "euterpe.auguries-i-local-stage/1",
+  "edition": "Auguries of Noise (Kleromancy I)",
+  "version": "v1.0.0",
+  "manifest_file": "RELEASE-MANIFEST.json",
+  "manifest_is_self_describing": true,
+  "files": [
+    {
+      "path": "BLAKE-RIGHTS.md",
+      "sha256": "3db96426e500c6ccece2fe26a73a0905df8c107504a7398765eca9f4ecc75b47",
+      "size_bytes": 2104,
+      "mode": "0644"
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "f0b04c860354a87ab2e28973540cfe22d6cc3ba326b1a11fbc5b4427a867bf2b",
+      "size_bytes": 2967,
+      "mode": "0644"
+    },
+    {
+      "path": "LIVE-BOOTSTRAP.md",
+      "sha256": "c7464a01eea2ad218472837f467a976b5ec6511fd5aef98cad947f8234935293",
+      "size_bytes": 23261,
+      "mode": "0644"
+    },
+    {
+      "path": "OPENCODE.md",
+      "sha256": "3acca01907f148a407febe01dff8478f54616e204a608324d5f6df495a73cf26",
+      "size_bytes": 2329,
+      "mode": "0644"
+    },
+    {
+      "path": "README.md",
+      "sha256": "2bebfcd82fd81fabcd458cfcc9b4804ddd5154ce1256b66e3bc0af574a150b9d",
+      "size_bytes": 8738,
+      "mode": "0644"
+    },
+    {
+      "path": "SOUND-CONTROL.md",
+      "sha256": "5946d933d2859c334b4fd1dc402e8279b6037d63ca4c5cc60f2e5375e8ec71f1",
+      "size_bytes": 20790,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/blake/README.md",
+      "sha256": "02cdcdd7b11018b5cc3de87f3ccc6d7ab4f9f393eeb44e893dccb8212864600d",
+      "size_bytes": 678,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/blake/corpus.json",
+      "sha256": "1e34c032f5f1be3fe463237b1470744bcde6a03fea41fb78a70b281c58e49436",
+      "size_bytes": 20562,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/browser_voice_bridge.css",
+      "sha256": "a0a525f85ce4cf3be78d7b012a32eb2d284fb3c55a258e2517f3d5a861faced9",
+      "size_bytes": 3959,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/browser_voice_bridge.html",
+      "sha256": "932855553d41d51d0a60c4c52f0ec3763ba02bc66ae39cb7958a90f077765868",
+      "size_bytes": 3537,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/browser_voice_bridge.js",
+      "sha256": "c9ca82f1d9c16d8a38a908e55e14fbab7a9dd524debc8d7851136aa90a4a419b",
+      "size_bytes": 40617,
+      "mode": "0644"
+    },
+    {
+      "path": "collaborator.pdf",
+      "sha256": "7f833f2a78f7dbe951d282a145d76628323913c48ddf3441c1ae797ca60c3ab8",
+      "size_bytes": 21570,
+      "mode": "0644"
+    },
+    {
+      "path": "conducting-prompts.md",
+      "sha256": "80f2a7127da6c350c5d3b8635d593cbc4d2658b4baec52f499fe90b829b80720",
+      "size_bytes": 13705,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/dissolution-allowlist.example.json",
+      "sha256": "0158ab859a66a6f996c820331dfc22c6482c858e1943915ecad49f50b1a1f786",
+      "size_bytes": 4921,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/dissolution-allowlist.json",
+      "sha256": "af25229b04b5463c56d45410ffcec14202fdace8043a03e411592de5b1d47283",
+      "size_bytes": 15790,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/dissolution-engine.md",
+      "sha256": "b9b43bff1be500b61096b8e873eac6d684b8643c0f3609aa977ec5eeafe43fd8",
+      "size_bytes": 52873,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/dissolution-set.json",
+      "sha256": "4552a11d73abfe0ce5e3916335ac210102f1046394075079331b500cf6f6a87d",
+      "size_bytes": 21266,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/midi-learn.md",
+      "sha256": "6d6f235a5b99c7d2b94cf4182fffdc18c4ea0df21e6b784c33aad5f381110ec5",
+      "size_bytes": 1866,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/__init__.py",
+      "sha256": "ff4fea91c99b82712e9426c21e99171db5f8384f102c425afc42ef171bed584d",
+      "size_bytes": 61,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/action_gate.py",
+      "sha256": "07c93819af7ed0da3207341fcac7cae90a2e5b8bba6880b8e696327d0ff13c17",
+      "size_bytes": 11696,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/analysis_features.py",
+      "sha256": "721de926edabed61b82264feac46ebed436d5b28134e818b26e39dfd7caa0e08",
+      "size_bytes": 16117,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/analysis_mapper.py",
+      "sha256": "5eca04b3ee28dc8a7c36830971a1ce2bfd9057083dd81d52743c04bd492d03d7",
+      "size_bytes": 35569,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/analysis_service.py",
+      "sha256": "05f4d4ea7c36ea6e13074cb89e6c9db4ce5b0fd9bc4e7792a6da023363ade42f",
+      "size_bytes": 61239,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/blake_corpus.py",
+      "sha256": "21c98799488b55f637b7219ce4aa795a427355be9651a082ec03d976156d3163",
+      "size_bytes": 3864,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/blake_voice.py",
+      "sha256": "9aa9ee9249680690b0d631d1c7d83f1f69cf38e7f143e3eab3511817b5be9e12",
+      "size_bytes": 34437,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/capture.py",
+      "sha256": "5a71af5a954d6b3a2d803531144732dc9206561046503ebab5b4332e72f869fc",
+      "size_bytes": 7261,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/capture_planner.py",
+      "sha256": "4338f170f9608449f74346c0cb3fb45d037da3c4236756a956bdc0a1e1634d79",
+      "size_bytes": 2367,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/chance_ledger.py",
+      "sha256": "cfa7a16bd6bf9c9c0eca9ffea6015b1df7f97a36c3ac6dc4c97d990c95fa5fa1",
+      "size_bytes": 5011,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/choir_assets.py",
+      "sha256": "a5cf50d68dcc96080eac23e3000b4beed29a9c1b8d917a71e05390b820cd9172",
+      "size_bytes": 9464,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/cue_events.py",
+      "sha256": "6fce5f5bfcb50d4123c939a03fdbda2f62ed678959845a334af58056cad64232",
+      "size_bytes": 8355,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/cues.py",
+      "sha256": "ec086b6426b892c2715488e524602e41841895c744014b2c624e9d1432a0bff1",
+      "size_bytes": 678,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/dissolution_score.py",
+      "sha256": "088841ddedb0920ae11e4f926043ca094511b21751779a690f6289af0578d764",
+      "size_bytes": 16299,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/eonta_reference.py",
+      "sha256": "025f26d1e734340cc5f114e7901b3b99ddd9134b39458eae85212cb708108546",
+      "size_bytes": 1326,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/fragments.py",
+      "sha256": "1816bc8f58c1db3a982a720164488cf9127ea63ace7eaeadaf79ff516998403a",
+      "size_bytes": 10461,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/live_adapter.py",
+      "sha256": "220416ecc0de21a4e230cd696b0f31e32c7697b4df729cd7a75f4d76342adcc6",
+      "size_bytes": 5179,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/mac_say_bridge.py",
+      "sha256": "21165b86630800fcede000ea24aa4b11886109007cf2bc823deabc2431acccf8",
+      "size_bytes": 42583,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/mac_say_context.py",
+      "sha256": "4d462a927b66a61597d1b519ece0daddf11a9eb8e08ee89c83581f92d6abfdff",
+      "size_bytes": 13526,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/mac_say_contracts.py",
+      "sha256": "9d0e00d28cafbd5a673cb9cbf6c57b451d5fc34173cf6afc9af0b0545398b331",
+      "size_bytes": 11752,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/mac_say_operator.py",
+      "sha256": "ec2a9b105ca0314f2d1720c22575901a9e6d2c1f3f92252c30d0bedd1bbb13d8",
+      "size_bytes": 33598,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/mac_say_presets.py",
+      "sha256": "13f26facd81a57ce1f26f505ad0c24f736bce48146c8c668e5e2d92d3c922fec",
+      "size_bytes": 2544,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/mac_say_queue.py",
+      "sha256": "bfca264869c4f5d4a16e9c34cb485d86beee3506b799d5d8ae72c7a6daa34238",
+      "size_bytes": 52498,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/mac_say_renderer.py",
+      "sha256": "ea7e4c88894497c52415f59c244e0a4869c7d164297efc709cc658c25813405e",
+      "size_bytes": 31652,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/macro_candidates.py",
+      "sha256": "5fb74bae3fa684947270d603183dcdcdc484b1515fcddb477476e10f4bd1470d",
+      "size_bytes": 30587,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/macro_tick.py",
+      "sha256": "2586c22edd532c2672450ebd1342870f7f91c1c549dd48c5b6f055996b1c4df2",
+      "size_bytes": 148964,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/meso.py",
+      "sha256": "1bb7906e6d542ff7c5cfc0bbb1d36344fa529b9ef648b23e3481f7c406087bbf",
+      "size_bytes": 75074,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/meso_core.py",
+      "sha256": "a0027608fd587ccbcb201083551138a6904a7d2fbb69245e02cc7c4f29b77942",
+      "size_bytes": 47677,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/meso_protocol.py",
+      "sha256": "d45cba4c651498390c5063f893a080729b2d3e79a85194bd8731c0c36f0093a1",
+      "size_bytes": 29043,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/meso_sampler.py",
+      "sha256": "15c185f24c9aa563765060a0081a58dcebb06ce3161910ef3aff543cf20beff7",
+      "size_bytes": 39182,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/midi_learn.py",
+      "sha256": "7ac56814afc59f813ecf4ca623ba777877485555d368661bcb48ef214f851f31",
+      "size_bytes": 3089,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/movement_cards.py",
+      "sha256": "687f3c88405bcee391716b3ccd8918429a8868b599c5d909d1dcab0d4f52c931",
+      "size_bytes": 1128,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/ortf_attenuation.py",
+      "sha256": "86500e8fbebadd0eb674a329bf451cd7e9a08ff6bacb76a34f50d9929f17fc59",
+      "size_bytes": 18695,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/ortf_bench.py",
+      "sha256": "ecbe8139f1308d6d93250ab067c65c16e848ea6daca5d2478824905007d15e02",
+      "size_bytes": 29218,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/ortf_capture_policy.py",
+      "sha256": "7b791f8d3ad5e92744c51ab201214a1869da3b0b59af873ea50260b57063fc3c",
+      "size_bytes": 22693,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/ortf_features.py",
+      "sha256": "97464340dc4d141e3260d16f59630c13ae9ec22049155527a99a3e9a78f93326",
+      "size_bytes": 17396,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/pitch_sets.py",
+      "sha256": "27640042395735748a2c062f98f4a2aba8571f8574a22b986fbc4eddd22cb1c9",
+      "size_bytes": 10715,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/regions.py",
+      "sha256": "03ee3783668e62ad5c20214178e17b124866757b296e74986c954e3135de606e",
+      "size_bytes": 2579,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/rehearsal_watch.py",
+      "sha256": "b23cb92517753a19a45a399d076af58054ad2fd48f02d914f023e8c6d21e2486",
+      "size_bytes": 38430,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/rotations.py",
+      "sha256": "6ef5f5ce7f1a56ece24fd020084c80c86c401dfb7fe1c9387795b1ecb6ee9659",
+      "size_bytes": 6111,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/runaway_guard.py",
+      "sha256": "0f882c5b0745510a30ecf785f1a0149c86a6a4d80c3d6761cb3265a1365d1218",
+      "size_bytes": 10899,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/runctl.py",
+      "sha256": "95385acfe1ef60d6bdd6c6f07107c6df02621e1bf780994bb37f1f8f86762294",
+      "size_bytes": 10192,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/score_osc.py",
+      "sha256": "c0846b98d9256e4e3f47556c717ca1f08583ab7b3296b16bb6c1fed96617bdcb",
+      "size_bytes": 20764,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/set_check.py",
+      "sha256": "2b07c67391e3255516eed5e4f31f1140411372106611f97b9aff85e335dc9cd4",
+      "size_bytes": 15058,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/steering_overlay.py",
+      "sha256": "9c1e6cf2e3863339f6a8e0a188b0337f1a1c973a31d06ae4ed6e28be6e30173e",
+      "size_bytes": 16017,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/tempo_follow.py",
+      "sha256": "815c72b9d277e03b79b1bb2724c4055e20ab8d9377277d299cf5fc341ea5e12d",
+      "size_bytes": 3152,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/tempo_source.py",
+      "sha256": "932c8361fbc5860b14ade4e2e4b6d9dcfb79b2b8ea5ba03d1a466c3a1c997d2f",
+      "size_bytes": 14132,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/voice_bridge.py",
+      "sha256": "79f779985544fab65f98c7e6a4ea3de36b6bb3ed7d32f91169d7d6be9e9274f7",
+      "size_bytes": 32512,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/voice_engine.py",
+      "sha256": "3972f7bb974083824bb67e562742aede1cb1cd53400bf2f085e99f1a3ebc70f4",
+      "size_bytes": 85329,
+      "mode": "0644"
+    },
+    {
+      "path": "euterpe/write_gate.py",
+      "sha256": "6f66652c4ebc959dbe7ef08b1840c40401d928e5e71bb67fff31689c8d2fb9e0",
+      "size_bytes": 8124,
+      "mode": "0644"
+    },
+    {
+      "path": "figures/acoustic-circuit.svg",
+      "sha256": "2b90b3743c3f52a2c560c755782244ef4c23a8cb7d5857d6fcceed2374b02643",
+      "size_bytes": 6807,
+      "mode": "0644"
+    },
+    {
+      "path": "figures/dissolution-field.svg",
+      "sha256": "4f24557c6d774c2f5f9efec13a6f0bfee0dc591b6f35aebea2dd365a712a1f5a",
+      "size_bytes": 5042,
+      "mode": "0644"
+    },
+    {
+      "path": "figures/orchestration-erasure.svg",
+      "sha256": "0f4fa2fcc1b211507a8875d1cbfe3f0fa271f9fab132dfacef92b69b3d79bf91",
+      "size_bytes": 6856,
+      "mode": "0644"
+    },
+    {
+      "path": "goals/movements/a_grain_of_sand.md",
+      "sha256": "8f214ac0c75df34ca9b306e25e5959e7536fa424047f11b927d456c511d5f11b",
+      "size_bytes": 1058,
+      "mode": "0644"
+    },
+    {
+      "path": "goals/movements/auguries.md",
+      "sha256": "e04ad5b970e7ebd09ed2666e7e8deca03e5d2d5a6bab44b188c24c6513725b19",
+      "size_bytes": 1084,
+      "mode": "0644"
+    },
+    {
+      "path": "goals/movements/fearful_symmetry.md",
+      "sha256": "e371fe99640a253457d69161bcc09ba8577ad1e27d7dff23562033d82fcd0f64",
+      "size_bytes": 1114,
+      "mode": "0644"
+    },
+    {
+      "path": "goals/movements/kleros.md",
+      "sha256": "45b69f02c7663f1477c2b4e153a44106d926da2cfd4ef90c68786e4926bea2a6",
+      "size_bytes": 1081,
+      "mode": "0644"
+    },
+    {
+      "path": "goals/movements/mnemosyne.md",
+      "sha256": "c6c95cb6bc260274368d3ff72d0dd77b96f152b760fef9e45bfb53cd531dfcf1",
+      "size_bytes": 1086,
+      "mode": "0644"
+    },
+    {
+      "path": "max/MIDI-mapper.maxpat",
+      "sha256": "b26d105308a9800de2307c96f2c34ae82748105e1349a2eafd36bb5861a6c64a",
+      "size_bytes": 5904,
+      "mode": "0644"
+    },
+    {
+      "path": "max/euterpe-listen.maxpat",
+      "sha256": "27e9cd9c1c7d5c518090bb0acdfda708d8eb509bea5131ec73b17f7044b6c6fd",
+      "size_bytes": 514103,
+      "mode": "0644"
+    },
+    {
+      "path": "max/euterpe_capture.js",
+      "sha256": "febb8bb2e1dbf63f3b6a7c577978512bc516c177a745b8dd094c69d6a697389e",
+      "size_bytes": 17827,
+      "mode": "0644"
+    },
+    {
+      "path": "max/euterpe_ortf_clean.maxpat",
+      "sha256": "5a11ae157cee9f60be7294434cee9d60e58f9ddbf2be3ed6592d9fe103bbf595",
+      "size_bytes": 23209,
+      "mode": "0644"
+    },
+    {
+      "path": "max/euterpe_ortf_fft.maxpat",
+      "sha256": "bcbb5928640bd4f1de8db9e3b0941e5e3a591b2fd54009c9c18fc2710d6233af",
+      "size_bytes": 8147,
+      "mode": "0644"
+    },
+    {
+      "path": "max/euterpe_ortf_mask.gendsp",
+      "sha256": "e8dc33ce2d1907bc278662fe10a0bed9ab3967e959a0bb48e1063ee453594a8e",
+      "size_bytes": 18513,
+      "mode": "0644"
+    },
+    {
+      "path": "max/euterpe_sampler.js",
+      "sha256": "cfac0fae2a1f154dd33b57b07d67a9f8a4d288e612989b2de3623634ce53ee50",
+      "size_bytes": 25818,
+      "mode": "0644"
+    },
+    {
+      "path": "opencode.example.json",
+      "sha256": "d24f929e6beab64829a1c1d28cc940305bd3dc666a311515a11cb25c02b2f4d5",
+      "size_bytes": 465,
+      "mode": "0644"
+    },
+    {
+      "path": "references.md",
+      "sha256": "0e7602f8eafd731d640f40f2fe5139102c71364bf8eb77660f133c36ed70d63d",
+      "size_bytes": 4801,
+      "mode": "0644"
+    },
+    {
+      "path": "score.pdf",
+      "sha256": "e1c467306a9d3a81462667568e5f94b3b9bcc221d1bbf9eee1ae18489a9da33b",
+      "size_bytes": 277620,
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/conduct/commit.sh",
+      "sha256": "2d500eeccf1b0f8951c7857f860897b8f79c2e9b361fb6c3a0db68f38299cd1c",
+      "size_bytes": 324,
+      "mode": "0755"
+    },
+    {
+      "path": "scripts/conduct/tick.sh",
+      "sha256": "960d9268324cef3ebfb2a27d4edc197ba1a49a4c7b718a300b2f272085e736fa",
+      "size_bytes": 1447,
+      "mode": "0755"
+    },
+    {
+      "path": "scripts/conduct/wait.sh",
+      "sha256": "6962b2188ab3686bd1f62179871026f00c8c5bf8711f2bfc95dd01fcef7dbfde",
+      "size_bytes": 849,
+      "mode": "0755"
+    },
+    {
+      "path": "scripts/max/gen_euterpe_listen.py",
+      "sha256": "7af3fc6ccc91d18b60878147411547503c196cb69f5b71ea3d46dbceee75dcd9",
+      "size_bytes": 157066,
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/max/gen_euterpe_ortf_candidate.py",
+      "sha256": "a93df7b8aced991ae864194cbc9177beabc5d416062edce38d05d5c313db49da",
+      "size_bytes": 10680,
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/rehearsal/conduct.sh",
+      "sha256": "308a7313b6ba6690cd54cbb6f09b341043f309fbf9fd45020d913364de6faa2e",
+      "size_bytes": 2998,
+      "mode": "0755"
+    },
+    {
+      "path": "tests/fixtures/euterpe-listen.owner-latest.maxpat",
+      "sha256": "d1702b085d90e59b92abd7dec7ad05d0fd4f244402e6f66f354254f050e33c9a",
+      "size_bytes": 463124,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/max_capture_writer_harness.js",
+      "sha256": "f0fc7c705819379f38db16304eed27ae3899559cee3220781395ea07e6ffff37",
+      "size_bytes": 12440,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/max_v8_sampler_harness.js",
+      "sha256": "14a0979da6b2bec068ade045fe39c3a8fc22273c5c5ffc1cf5bf0e0214c7b67c",
+      "size_bytes": 18195,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_action_gate.py",
+      "sha256": "00b2ebcdf2dd01c6528e934511065e73b0b25071696f58033795d0a3db31c391",
+      "size_bytes": 14122,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_analysis_features.py",
+      "sha256": "6299caa3cec139ce34aa27343b684c5be24bc058398c7fc9794ff4db34ef1c0e",
+      "size_bytes": 10712,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_analysis_mapper.py",
+      "sha256": "fff92a457ca80a975b14d03d8f8fde1609fc23ceb1c044befbb2a7f0e1f4c4b2",
+      "size_bytes": 34243,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_analysis_service.py",
+      "sha256": "bf082b245cdf5cd5e4ebe1a1b474cfe2607e4f322fa26620105811c90528cd07",
+      "size_bytes": 52289,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_blake_corpus.py",
+      "sha256": "ed2a8b83e0e888736af0fbd2bd53a1bb0dd6a3f5239dcd99fbbc23b41f60adad",
+      "size_bytes": 3461,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_blake_voice.py",
+      "sha256": "c14e6a4b1a7c8d52adc67256645b8e38b9b0cee689c4eacc7c652fe5ffbe9ba3",
+      "size_bytes": 31963,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_browser_voice_bridge.cjs",
+      "sha256": "d6f8442b35b611d911349a6da3ef516855591844fbd16c312837f3ae22f25487",
+      "size_bytes": 21141,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_capture.py",
+      "sha256": "2cc6a1ffcd73cc9dbf44480f9b057e2c5f187b55a5448cac3cc19468b51fa618",
+      "size_bytes": 8799,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_capture_planner.py",
+      "sha256": "d823effb887d94acf109c56e29e8a148e37f89a8823a01d4ea0aeb4c7d2a3658",
+      "size_bytes": 2585,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_chance_ledger.py",
+      "sha256": "fc8727e7ac4ef1beb8d95ef4d91c735ec1c3b3350e19b14a3c0524566f2094b1",
+      "size_bytes": 2797,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_choir_assets.py",
+      "sha256": "a7c357dcbca36363f7531edf36f54201cfcabc461a56ad704cfc46c2695a8858",
+      "size_bytes": 8965,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_conduct_scripts.py",
+      "sha256": "8cbe1ba7a4662c6eafb2761756cbed0e0a40e7a61ebdb8ebc8e76d6467d40893",
+      "size_bytes": 602,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_cue_events.py",
+      "sha256": "dead9bdcc990a179820af96b9607f33e327c222f3a9ecdee4284980d723bb061",
+      "size_bytes": 6800,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_cues.py",
+      "sha256": "db563214687f2473c0ece288170131a071ad6c15b3647752398cb15a8a745ae0",
+      "size_bytes": 1667,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_dissolution_map_doc.py",
+      "sha256": "8bcfef84bf868087252dc40a23124d2bdf6187cc880baf69e8150377ab9a966b",
+      "size_bytes": 2286,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_dissolution_score.py",
+      "sha256": "8ace0b798cb9397e83d3815c372015f8a8329b8291ad288c062268650c35ef44",
+      "size_bytes": 8262,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_dissolution_set_doc.py",
+      "sha256": "0b0ae56ee89dd8179f2ae81e42e685d4a8092a2cba2b4415bd17724770a466ed",
+      "size_bytes": 4827,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_eonta_reference.py",
+      "sha256": "8239188ddf586ac0fdf424549f804aee8f98c0f67cd133bf0a89945b836a4ef6",
+      "size_bytes": 1993,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_euterpe_listen_patch.py",
+      "sha256": "671c1dbd5a6b26ee7f20f8e46a1f56c6910f6d196d52304720b70b7a251dcb3c",
+      "size_bytes": 122808,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_fragments.py",
+      "sha256": "81943c09b130a44b94ef3e2f32edfae2724b288e284866eb4f0ba76217aca05c",
+      "size_bytes": 8485,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_live_adapter.py",
+      "sha256": "0254a18027b8d314a7a6dc1fb0529c2a84ad314d58a7ebebf38275ff394f9f99",
+      "size_bytes": 5907,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_mac_say_bridge.py",
+      "sha256": "9e4b4416b5a1e91a289b83886d85ecf72fbce003c01f9aefc1d2882ab26ff399",
+      "size_bytes": 17523,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_mac_say_context.py",
+      "sha256": "e4d5a400d69c3029d6ed26b54662ff460a0520951b8330ad8d357664416a05c5",
+      "size_bytes": 11438,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_mac_say_contracts.py",
+      "sha256": "9c74de01826e806fd446b9ab71acca53af2227875400e7bf53202680ab6aa4e9",
+      "size_bytes": 15180,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_mac_say_operator.py",
+      "sha256": "27ae313d5889b647bac174aaaf8cb4b60b726afb746c91b8e6dc35a62a2ff64a",
+      "size_bytes": 19514,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_mac_say_presets.py",
+      "sha256": "5e0888686377afac10d20049394788d532120e2781aa87220040d040b4be2301",
+      "size_bytes": 2909,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_mac_say_queue.py",
+      "sha256": "db75946aa8a51988be8f030e894adb5571939ae67652579e895f7f7b639c94d4",
+      "size_bytes": 31151,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_mac_say_renderer.py",
+      "sha256": "39acfeee1b8bb78ea671935f21a2f7682ea201575f962c32db8342514e94a6c5",
+      "size_bytes": 29537,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_macro_candidates.py",
+      "sha256": "ee738b4922ead7cbeb9f99d6e4ebb4b83f8ea313efae4cba780740e637cc8588",
+      "size_bytes": 16842,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_macro_tick.py",
+      "sha256": "e42e99177fd443e2bd2f0f6523820a9c54e0564474469ee12d9002ad3018d7d7",
+      "size_bytes": 170587,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_max_capture_writer.py",
+      "sha256": "f040a4e30ce3ef60ff070352ea420581a47fcc388e02fe4ebd2c7d5b53659aad",
+      "size_bytes": 747,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_max_sampler_v8.py",
+      "sha256": "88d3ae3a67859c93256e981386da1b1e998fa260e92b18f08d0574054b159055",
+      "size_bytes": 1303,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_meso.py",
+      "sha256": "cd2c0cfbf3fcb7d6d69d505e6f4bd056ce4a17883bd1713e27d15bc8c68678fe",
+      "size_bytes": 152957,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_meso_sampler.py",
+      "sha256": "950e3e654a7df74ebc5974d0a1bb0194b2fa773e61d0631d64ced3e0b804a6d3",
+      "size_bytes": 21706,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_midi_learn.py",
+      "sha256": "f8a94980c35ad6328e8173e1d1240c7d779d0b55dca08025541e5bc3c099ed0c",
+      "size_bytes": 4526,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_movement_cards.py",
+      "sha256": "fd121ea5a8a666711c513fa79cdef683648d4dfda7440e9b295311d53d3a0777",
+      "size_bytes": 4957,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_ortf_attenuation.py",
+      "sha256": "063f1c07990b22f314a2f5a25520189d7b35df83ca0c5c928e74483810933f32",
+      "size_bytes": 18279,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_ortf_bench.py",
+      "sha256": "54f5e0e3813e3da3e3714f3cc05a5371c7699ea1b6b2e997b66b36cc70d7809e",
+      "size_bytes": 7086,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_ortf_candidate_patch.py",
+      "sha256": "bcf04a474f2c0d49a9a99c36b54d13c344997695187eb10740bbd19d66bb0aab",
+      "size_bytes": 11762,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_ortf_capture_policy.py",
+      "sha256": "d67e49e872e059f6471e535ba1ddd1f892b6d3718b2c36b245ad0080cba102a7",
+      "size_bytes": 16412,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_ortf_features.py",
+      "sha256": "99e4b8b6b77d2171ac3330b62fd8e8372798252489cdc01ddc46ce79a44f4e62",
+      "size_bytes": 13797,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_ortf_max_patch.py",
+      "sha256": "d4f1316818b0b0bd2ff8fb0a634a82a60b62f026dd9c61370f2b75ab6d52b511",
+      "size_bytes": 17998,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_pitch_sets.py",
+      "sha256": "fa2dfefa9280b2d5e203ff05f82a82b0c6c3a59f8d7f46453dc6093a7882de92",
+      "size_bytes": 6965,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_regions.py",
+      "sha256": "897742d35a9ff98f98bb791a678cb4713f7df55dfc7e018f1130c3a4603e5982",
+      "size_bytes": 1413,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_rehearsal_watch.py",
+      "sha256": "d02b910bc824be56d03103e888c882bd547ae87922e150371159ceb4791bb5fc",
+      "size_bytes": 15152,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_rotations.py",
+      "sha256": "d7b3fbee6a44df3f4e6b32d021b5c56596f5c168610f9e50a11dcf04fec299b2",
+      "size_bytes": 2353,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_runaway_guard.py",
+      "sha256": "47fb235bf91281b22db60fbf322f79ac2f186c4910b2174a6f6fe1d950c39399",
+      "size_bytes": 7150,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_runctl.py",
+      "sha256": "24c05b661eb4ad366fd72be10029ea32e4515a6e14deed6749b1b53af5ba0650",
+      "size_bytes": 4401,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_score_osc.py",
+      "sha256": "2d86afc077bbdebbfe125fa7874c39dca6f659699c0f095949191d29be577907",
+      "size_bytes": 22238,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_set_check.py",
+      "sha256": "01d16f7f4703ac6c811cbd16714a6088273d723ff0266d17ac5c6c409392dc69",
+      "size_bytes": 20427,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_steering_overlay.py",
+      "sha256": "710fcadbd969c25525513a705635fecf2e7eda7e8ff6a486f388f7f29dfcb643",
+      "size_bytes": 16885,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_tempo_follow.py",
+      "sha256": "8d9d75c8b761776cc5e1c596162eb8bc3a30be19303a709821006f13d3861030",
+      "size_bytes": 3737,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_tempo_source.py",
+      "sha256": "50e113d38c876a093829d5ba1d14dd8292ff838a379dc8b3080dfe4843797567",
+      "size_bytes": 9485,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_tempo_source_service.py",
+      "sha256": "420b364f5566de1f1c0267f0e3bafa1cdf54a9a215310e98077c58b424e3c8ba",
+      "size_bytes": 11560,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_verified_tempo_consumers.py",
+      "sha256": "2320b81a867b90b4bf095c1cc34ba39b7cd1771862a498d6a4ec5d7e46a39232",
+      "size_bytes": 5401,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_voice_bridge.py",
+      "sha256": "74ab8a7c9d9836f138a5c763f8e4d69314bf75efaad426bfc27f931b5021fe2e",
+      "size_bytes": 26565,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_voice_engine.py",
+      "sha256": "5d54347ad6fea562ab583c4dff9444b0a923ac3db1fdde77fb621359893e3eba",
+      "size_bytes": 38208,
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_write_gate.py",
+      "sha256": "35f2254c0abda74d780002ce621ca4d1bd838e0e6e0510953eba8bcf6dc572e6",
+      "size_bytes": 15378,
+      "mode": "0644"
+    }
+  ]
+}

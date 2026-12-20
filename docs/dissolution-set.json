@@ -1,0 +1,910 @@
+{
+  "schema": "euterpe.dissolution-set/1",
+  "set_identity": "EUT SET · dissolution-studio",
+  "host_set_note": "kleromancy Project, extended 2026-12-07; owner saved a pre-change copy",
+  "roles": {
+    "drone": "Dissolve · Drone",
+    "choir": "Dissolve · Choir",
+    "choir_rhythm": "Dissolve · Choir Rhythm",
+    "slices_a": "Dissolve · Slices A",
+    "slices_b": "Dissolve · Slices B",
+    "voice": "Euterpe · Vocaliser",
+    "mnemosyne_ring": "Dissolve · Mnemosyne ring",
+    "lottery_in": "Auguries · Lottery In",
+    "gate_mod": "Dissolve · Gate",
+    "resonator_midi": "Dissolve · Resonator MIDI",
+    "program_bus": "Auguries · Program Bus",
+    "output_tap": "Dissolve · Output tap",
+    "slices_audio": "Dissolve · Slices",
+    "auguries_choir": "Auguries · Choir",
+    "auguries_mnemosyne": "Auguries · Mnemosyne",
+    "auguries_voice": "Auguries · Voice",
+    "karen": "Euterpe · Karen",
+    "auguries_cues": "Auguries · Cues",
+    "grain": "Dissolve · Grain",
+    "return_reverb": "A-Reverb",
+    "return_delay": "B-Delay"
+  },
+  "tracks": [
+    {
+      "index": 0,
+      "name": "Auguries · Mnemosyne",
+      "kind": "audio",
+      "input": {
+        "type": "No Input",
+        "channel": ""
+      },
+      "monitoring": "off",
+      "output": {
+        "type": "Bus · Memory",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.78,
+      "sends": {
+        "A-Reverb": 0.45,
+        "B-Delay": 0.3
+      },
+      "devices": [
+        {
+          "name": "Grain Delay",
+          "class_name": "GrainDelay",
+          "key_params": {
+            "Device On": "On",
+            "Feedback": "40 %",
+            "DryWet": "71 %",
+            "Delay Mode": "On"
+          }
+        },
+        {
+          "name": "Spectral Resonator",
+          "class_name": "Transmute",
+          "key_params": {
+            "Device On": "On",
+            "Decay": "1.50 s",
+            "Dry Wet": "77 %"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "name": "Auguries · Program Bus",
+      "kind": "audio",
+      "input": {
+        "type": "No Input",
+        "channel": ""
+      },
+      "monitoring": "in",
+      "output": {
+        "type": "Main",
+        "channel": ""
+      },
+      "mute": false,
+      "volume": 0.85,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Limiter",
+          "class_name": "Limiter",
+          "key_params": {
+            "Device On": "On",
+            "Mode": "Standard"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Auguries · Cues",
+      "kind": "midi",
+      "input": {
+        "type": "All Ins",
+        "channel": "All Channels"
+      },
+      "monitoring": "auto",
+      "output": {
+        "type": "No Output",
+        "channel": ""
+      },
+      "mute": false,
+      "volume": 0.85,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": []
+    },
+    {
+      "index": 3,
+      "name": "Auguries · Voice",
+      "kind": "audio",
+      "input": {
+        "type": "No Input",
+        "channel": ""
+      },
+      "monitoring": "off",
+      "output": {
+        "type": "Bus · Voice",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.82,
+      "sends": {
+        "A-Reverb": 0.6,
+        "B-Delay": 0.35
+      },
+      "devices": [
+        {
+          "name": "EQ Eight",
+          "class_name": "Eq8",
+          "key_params": {
+            "Device On": "On"
+          }
+        },
+        {
+          "name": "Vocoder",
+          "class_name": "Vocoder",
+          "key_params": {
+            "Device On": "On",
+            "Dry/Wet": "83.0 %"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Auguries · Lottery In",
+      "kind": "audio",
+      "input": {
+        "type": "Ext. In",
+        "channel": "1/2"
+      },
+      "monitoring": "off",
+      "output": {
+        "type": "Sends Only",
+        "channel": ""
+      },
+      "mute": true,
+      "volume": 0.85,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Auto Filter",
+          "class_name": "AutoFilter",
+          "key_params": {
+            "Device On": "On",
+            "LFO Stereo Mode": "Phase"
+          }
+        },
+        {
+          "name": "Limiter",
+          "class_name": "Limiter",
+          "key_params": {
+            "Device On": "On",
+            "Mode": "Standard"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Auguries · Choir",
+      "kind": "audio",
+      "input": {
+        "type": "No Input",
+        "channel": ""
+      },
+      "monitoring": "off",
+      "output": {
+        "type": "Bus · Voice",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.8,
+      "sends": {
+        "A-Reverb": 0.54,
+        "B-Delay": 0.2
+      },
+      "devices": [
+        {
+          "name": "Hybrid Reverb",
+          "class_name": "Hybrid",
+          "key_params": {
+            "Device On": "On",
+            "Decay": "8.00 s",
+            "Dry/Wet": "80 %"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Euterpe · Karen",
+      "kind": "audio",
+      "input": {
+        "type": "No Input",
+        "channel": ""
+      },
+      "monitoring": "off",
+      "output": {
+        "type": "Bus · Voice",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.8,
+      "sends": {
+        "A-Reverb": 0.53,
+        "B-Delay": 0.55
+      },
+      "devices": []
+    },
+    {
+      "index": 7,
+      "name": "Euterpe · Vocaliser",
+      "kind": "audio",
+      "input": {
+        "type": "Ext. In",
+        "channel": "13/14"
+      },
+      "monitoring": "in",
+      "output": {
+        "type": "Bus · Voice",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.7,
+      "sends": {
+        "A-Reverb": 0.3,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Vocoder",
+          "class_name": "Vocoder",
+          "key_params": {
+            "Device On": "On",
+            "Dry/Wet": "75.0 %"
+          }
+        },
+        {
+          "name": "Spectral Resonator",
+          "class_name": "Transmute",
+          "key_params": {
+            "Device On": "On",
+            "Decay": "1.50 s",
+            "Dry Wet": "50 %"
+          }
+        },
+        {
+          "name": "Grain Delay",
+          "class_name": "GrainDelay",
+          "key_params": {
+            "Device On": "On",
+            "Feedback": "30 %",
+            "DryWet": "40 %",
+            "Delay Mode": "On"
+          }
+        },
+        {
+          "name": "Spectral Time",
+          "class_name": "Spectral",
+          "key_params": {
+            "Device On": "On",
+            "Mode": "Manual",
+            "Retrigger Mode": "Onsets",
+            "Delay Feedback": "0.0 %",
+            "Dry Wet": "45 %"
+          }
+        },
+        {
+          "name": "Hybrid Reverb",
+          "class_name": "Hybrid",
+          "key_params": {
+            "Device On": "On",
+            "Decay": "8.00 s",
+            "Dry/Wet": "55 %"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Dissolve · Drone",
+      "kind": "midi",
+      "input": {
+        "type": "IAC Driver (Euterpe)",
+        "channel": "Ch. 1"
+      },
+      "monitoring": "in",
+      "output": {
+        "type": "Auguries · Program Bus",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.5,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Fat Heavy Drone Pad",
+          "class_name": "MultiSampler",
+          "key_params": {
+            "Device On": "On",
+            "Glide Mode": "Off",
+            "Ve Decay": "708 ms",
+            "Ve Mode": "None",
+            "Trigger Mode": "Trigger",
+            "Fe Decay": "245 ms",
+            "Fe Mode": "Beat",
+            "L 2 St Mode": "Phase",
+            "Ae Decay": "2.73 s",
+            "Ae Mode": "None"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "name": "Dissolve · Choir",
+      "kind": "midi",
+      "input": {
+        "type": "IAC Driver (Euterpe)",
+        "channel": "Ch. 2"
+      },
+      "monitoring": "in",
+      "output": {
+        "type": "Bus · Voice",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.5,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Sampler",
+          "class_name": "MultiSampler",
+          "key_params": {
+            "Device On": "On",
+            "Glide Mode": "Off",
+            "Ve Decay": "600 ms",
+            "Ve Mode": "None",
+            "Trigger Mode": "Trigger",
+            "Fe Decay": "600 ms",
+            "Fe Mode": "None"
+          }
+        },
+        {
+          "name": "Reverb",
+          "class_name": "Reverb",
+          "key_params": {
+            "Device On": "On",
+            "Decay Time": "4.50 s",
+            "Dry/Wet": "35 %"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "name": "Dissolve · Choir Rhythm",
+      "kind": "midi",
+      "input": {
+        "type": "No Input",
+        "channel": ""
+      },
+      "monitoring": "off",
+      "output": {
+        "type": "Bus · Voice",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.5,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Sampler",
+          "class_name": "MultiSampler",
+          "key_params": {
+            "Device On": "On",
+            "Glide Mode": "Off",
+            "Ve Decay": "600 ms",
+            "Ve Mode": "None",
+            "Trigger Mode": "Trigger",
+            "Fe Decay": "600 ms",
+            "Fe Mode": "None"
+          }
+        },
+        {
+          "name": "Reverb",
+          "class_name": "Reverb",
+          "key_params": {
+            "Device On": "On",
+            "Decay Time": "4.50 s",
+            "Dry/Wet": "35 %"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "name": "Dissolve · Resonator MIDI",
+      "kind": "midi",
+      "input": {
+        "type": "IAC Driver (Euterpe)",
+        "channel": "Ch. 3"
+      },
+      "monitoring": "in",
+      "output": {
+        "type": "No Output",
+        "channel": ""
+      },
+      "mute": false,
+      "volume": 0.85,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": []
+    },
+    {
+      "index": 12,
+      "name": "Dissolve · Slices A",
+      "kind": "midi",
+      "input": {
+        "type": "IAC Driver (Euterpe)",
+        "channel": "Ch. 4"
+      },
+      "monitoring": "in",
+      "output": {
+        "type": "Bus · Memory",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.5,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Simpler",
+          "class_name": "OriginalSimpler",
+          "key_params": {
+            "Device On": "On",
+            "Glide Mode": "Off",
+            "Pe Decay": "600 ms",
+            "Ve Decay": "600 ms",
+            "Ve Mode": "None",
+            "Trigger Mode": "Trigger",
+            "Fe Decay": "600 ms"
+          }
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "name": "Dissolve · Slices B",
+      "kind": "midi",
+      "input": {
+        "type": "IAC Driver (Euterpe)",
+        "channel": "Ch. 4"
+      },
+      "monitoring": "in",
+      "output": {
+        "type": "Bus · Memory",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.5,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Simpler",
+          "class_name": "OriginalSimpler",
+          "key_params": {
+            "Device On": "On",
+            "Glide Mode": "Off",
+            "Pe Decay": "600 ms",
+            "Ve Decay": "600 ms",
+            "Ve Mode": "None",
+            "Trigger Mode": "Trigger",
+            "Fe Decay": "600 ms"
+          }
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "name": "Dissolve · Gate",
+      "kind": "midi",
+      "input": {
+        "type": "IAC Driver (Euterpe)",
+        "channel": "Ch. 5"
+      },
+      "monitoring": "in",
+      "output": {
+        "type": "Sends Only",
+        "channel": ""
+      },
+      "mute": false,
+      "volume": 0.85,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Operator",
+          "class_name": "Operator",
+          "key_params": {
+            "Device On": "On",
+            "Ae Decay": "1.00 s",
+            "Ae Mode": "None",
+            "Be Decay": "400 ms",
+            "Be Mode": "None",
+            "Ce Decay": "400 ms",
+            "Ce Mode": "None",
+            "De Decay": "400 ms",
+            "De Mode": "None",
+            "Pe Decay": "400 ms",
+            "Pe Mode": "None",
+            "Le Decay": "600 ms",
+            "Le Mode": "None",
+            "Fe Decay": "600 ms",
+            "Fe Mode": "None"
+          }
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "name": "Dissolve · Grain",
+      "kind": "midi",
+      "input": {
+        "type": "IAC Driver (Euterpe)",
+        "channel": "Ch. 6"
+      },
+      "monitoring": "in",
+      "output": {
+        "type": "Bus · Memory",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.5,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Simpler",
+          "class_name": "OriginalSimpler",
+          "key_params": {
+            "Device On": "On",
+            "Glide Mode": "Off",
+            "Pe Decay": "600 ms",
+            "Ve Decay": "600 ms",
+            "Ve Mode": "None",
+            "Trigger Mode": "Trigger",
+            "Fe Decay": "600 ms"
+          }
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "name": "Dissolve · Mnemosyne ring",
+      "kind": "audio",
+      "input": {
+        "type": "No Input",
+        "channel": ""
+      },
+      "monitoring": "off",
+      "output": {
+        "type": "Bus · Memory",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.5,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Grain Delay",
+          "class_name": "GrainDelay",
+          "key_params": {
+            "Device On": "On",
+            "Feedback": "35 %",
+            "DryWet": "60 %",
+            "Delay Mode": "On"
+          }
+        },
+        {
+          "name": "Spectral Resonator",
+          "class_name": "Transmute",
+          "key_params": {
+            "Device On": "On",
+            "Decay": "1.50 s",
+            "Dry Wet": "50 %"
+          }
+        },
+        {
+          "name": "Spectral Time",
+          "class_name": "Spectral",
+          "key_params": {
+            "Device On": "On",
+            "Mode": "Manual",
+            "Retrigger Mode": "Onsets",
+            "Delay Feedback": "0.0 %",
+            "Dry Wet": "40 %"
+          }
+        },
+        {
+          "name": "Hybrid Reverb",
+          "class_name": "Hybrid",
+          "key_params": {
+            "Device On": "On",
+            "Decay": "6.00 s",
+            "Dry/Wet": "50 %"
+          }
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "name": "Dissolve · Output tap",
+      "kind": "audio",
+      "input": {
+        "type": "Auguries · Program Bus",
+        "channel": "Post Mixer"
+      },
+      "monitoring": "in",
+      "output": {
+        "type": "Ext. Out",
+        "channel": "13/14"
+      },
+      "mute": false,
+      "volume": 0.85,
+      "sends": {
+        "A-Reverb": 0.0,
+        "B-Delay": 0.0
+      },
+      "devices": [
+        {
+          "name": "Utility",
+          "class_name": "StereoGain",
+          "key_params": {
+            "Device On": "On",
+            "Channel Mode": "Stereo"
+          }
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "name": "Bus · Voice",
+      "kind": "audio",
+      "mute": false,
+      "volume": 0.8500000238418579,
+      "sends": {},
+      "devices": [],
+      "input": {
+        "type": "No Input",
+        "channel": ""
+      },
+      "output": {
+        "type": "Auguries · Program Bus",
+        "channel": "Track In"
+      },
+      "monitoring": "in"
+    },
+    {
+      "index": 19,
+      "name": "Bus · Memory",
+      "kind": "audio",
+      "mute": false,
+      "volume": 0.8500000238418579,
+      "sends": {},
+      "devices": [],
+      "input": {
+        "type": "No Input",
+        "channel": ""
+      },
+      "output": {
+        "type": "Auguries · Program Bus",
+        "channel": "Track In"
+      },
+      "monitoring": "in"
+    },
+    {
+      "index": 20,
+      "name": "Stem · Voice",
+      "kind": "audio",
+      "mute": false,
+      "volume": 0.8500000238418579,
+      "sends": {},
+      "devices": [
+        {
+          "name": "Limiter",
+          "class_name": "Limiter",
+          "key_params": {
+            "Device On": "On",
+            "Ceiling": "-6.0 dB",
+            "Release": "100 ms",
+            "Lookahead": "1.5 ms"
+          }
+        }
+      ],
+      "input": {
+        "type": "Bus · Voice",
+        "channel": "Post Mixer"
+      },
+      "output": {
+        "type": "Ext. Out",
+        "channel": "3/4"
+      },
+      "monitoring": "in"
+    },
+    {
+      "index": 21,
+      "name": "Stem · Memory",
+      "kind": "audio",
+      "mute": false,
+      "volume": 0.8500000238418579,
+      "sends": {},
+      "devices": [
+        {
+          "name": "Limiter",
+          "class_name": "Limiter",
+          "key_params": {
+            "Device On": "On",
+            "Ceiling": "-6.0 dB",
+            "Release": "100 ms",
+            "Lookahead": "1.5 ms"
+          }
+        }
+      ],
+      "input": {
+        "type": "Bus · Memory",
+        "channel": "Post Mixer"
+      },
+      "output": {
+        "type": "Ext. Out",
+        "channel": "5/6"
+      },
+      "monitoring": "in"
+    },
+    {
+      "index": 22,
+      "name": "Dissolve · Slices",
+      "kind": "audio",
+      "input": {
+        "type": "Ext. In",
+        "channel": "17/18"
+      },
+      "monitoring": "in",
+      "output": {
+        "type": "Bus · Memory",
+        "channel": "Track In"
+      },
+      "mute": false,
+      "volume": 0.5,
+      "sends": {},
+      "devices": []
+    }
+  ],
+  "returns": [
+    {
+      "name": "A-Reverb",
+      "devices": [
+        {
+          "name": "Reverb",
+          "class_name": "Reverb",
+          "key_params": {
+            "Device On": "On",
+            "Decay Time": "2.50 s",
+            "Dry/Wet": "100 %"
+          }
+        }
+      ],
+      "output": "Auguries · Program Bus"
+    },
+    {
+      "name": "B-Delay",
+      "devices": [
+        {
+          "name": "Delay",
+          "class_name": "Delay",
+          "key_params": {
+            "Device On": "On",
+            "Delay Mode": "Repitch",
+            "Feedback": "21 %",
+            "Dry/Wet": "100 %"
+          }
+        }
+      ],
+      "output": "Auguries · Program Bus"
+    }
+  ],
+  "scenes": [
+    "AON 1 · Kleros",
+    "AON 2 · Mnemosyne",
+    "AON 3 · Auguries",
+    "AON 4 · Fearful Symmetry",
+    "AON 5 · A Grain of Sand",
+    "EUT capture",
+    "EUT SET · dissolution-studio"
+  ],
+  "iac": {
+    "bus": "IAC Driver (Euterpe)",
+    "channels": {
+      "1": "Dissolve · Drone",
+      "2": "Dissolve · Choir",
+      "3": "Dissolve · Resonator MIDI",
+      "4": [
+        "Dissolve · Slices A",
+        "Dissolve · Slices B"
+      ],
+      "5": "Dissolve · Gate",
+      "6": "Dissolve · Grain"
+    },
+    "live_output_to_iac": "off"
+  },
+  "ui_only_settings": [
+    "Vocoder carrier External ← Dissolve · Drone on Euterpe · Vocaliser",
+    "Spectral Resonator Mode MIDI, MIDI From Dissolve · Resonator MIDI on Euterpe · Vocaliser and Dissolve · Mnemosyne ring",
+    "Live Output Config Ext. Out 13/14 enabled",
+    "IAC Track/Remote input on, output off",
+    "Dissolve racks not used — CC 107 is MIDI-mapped directly to chain parameters (task 5.4)",
+    "Live Input Config Ext. In 17/18 enabled by owner for BlackHole 5–6 → Max sampler",
+    "BlackHole 5–6 is Max sampler output (Max dac~ 15/16); never route Live Ext. Out 15/16 back to it"
+  ],
+  "stems": {
+    "voice": {
+      "bus": "Bus · Voice",
+      "tap": "Stem · Voice",
+      "ext_out": "3/4",
+      "sources": [
+        "Euterpe · Vocaliser",
+        "Dissolve · Choir",
+        "Dissolve · Choir Rhythm",
+        "Auguries · Voice",
+        "Auguries · Choir",
+        "Euterpe · Karen"
+      ]
+    },
+    "memory": {
+      "bus": "Bus · Memory",
+      "tap": "Stem · Memory",
+      "ext_out": "5/6",
+      "sources": [
+        "Dissolve · Mnemosyne ring",
+        "Auguries · Mnemosyne",
+        "Dissolve · Slices A",
+        "Dissolve · Slices B",
+        "Dissolve · Grain"
+      ]
+    },
+    "note": "Tascam ch 3/4 and 5/6 take USB returns 3/4 and 5/6 and are kept out of the PA mix (owner patch). Main → Ext. Out 1/2 → Tascam 9/10."
+  }
+}

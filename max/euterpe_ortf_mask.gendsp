@@ -1,0 +1,425 @@
+{
+  "patcher": {
+    "fileversion": 1,
+    "appversion": {
+      "major": 9,
+      "minor": 2,
+      "revision": 0,
+      "architecture": "x64",
+      "modernui": 1
+    },
+    "classnamespace": "dsp.gen",
+    "rect": [
+      30,
+      30,
+      1120,
+      760
+    ],
+    "boxes": [
+      {
+        "box": {
+          "id": "mask-in-1",
+          "maxclass": "newobj",
+          "patching_rect": [
+            20,
+            20,
+            50,
+            22
+          ],
+          "numinlets": 0,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "text": "in 1"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-in-2",
+          "maxclass": "newobj",
+          "patching_rect": [
+            20,
+            62,
+            50,
+            22
+          ],
+          "numinlets": 0,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "text": "in 2"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-in-3",
+          "maxclass": "newobj",
+          "patching_rect": [
+            20,
+            104,
+            50,
+            22
+          ],
+          "numinlets": 0,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "text": "in 3"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-in-4",
+          "maxclass": "newobj",
+          "patching_rect": [
+            20,
+            146,
+            50,
+            22
+          ],
+          "numinlets": 0,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "text": "in 4"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-in-5",
+          "maxclass": "newobj",
+          "patching_rect": [
+            20,
+            188,
+            50,
+            22
+          ],
+          "numinlets": 0,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "text": "in 5"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-in-6",
+          "maxclass": "newobj",
+          "patching_rect": [
+            20,
+            230,
+            50,
+            22
+          ],
+          "numinlets": 0,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "text": "in 6"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-in-7",
+          "maxclass": "newobj",
+          "patching_rect": [
+            20,
+            272,
+            50,
+            22
+          ],
+          "numinlets": 0,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "text": "in 7"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-in-8",
+          "maxclass": "newobj",
+          "patching_rect": [
+            20,
+            314,
+            50,
+            22
+          ],
+          "numinlets": 0,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "text": "in 8"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-in-9",
+          "maxclass": "newobj",
+          "patching_rect": [
+            20,
+            356,
+            50,
+            22
+          ],
+          "numinlets": 0,
+          "numoutlets": 1,
+          "outlettype": [
+            ""
+          ],
+          "text": "in 9"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-out-1",
+          "maxclass": "newobj",
+          "patching_rect": [
+            1020,
+            100,
+            55,
+            22
+          ],
+          "numinlets": 1,
+          "numoutlets": 0,
+          "text": "out 1"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-out-2",
+          "maxclass": "newobj",
+          "patching_rect": [
+            1020,
+            142,
+            55,
+            22
+          ],
+          "numinlets": 1,
+          "numoutlets": 0,
+          "text": "out 2"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-out-3",
+          "maxclass": "newobj",
+          "patching_rect": [
+            1020,
+            184,
+            55,
+            22
+          ],
+          "numinlets": 1,
+          "numoutlets": 0,
+          "text": "out 3"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-out-4",
+          "maxclass": "newobj",
+          "patching_rect": [
+            1020,
+            226,
+            55,
+            22
+          ],
+          "numinlets": 1,
+          "numoutlets": 0,
+          "text": "out 4"
+        }
+      },
+      {
+        "box": {
+          "id": "mask-code",
+          "maxclass": "codebox",
+          "patching_rect": [
+            20,
+            20,
+            1070,
+            700
+          ],
+          "numinlets": 9,
+          "numoutlets": 4,
+          "outlettype": [
+            "signal",
+            "signal",
+            "signal",
+            "signal"
+          ],
+          "code": "Param health(0);\nData ref_a(2048);\nData ref_b(2048);\nData mic_l_a(2048);\nData mic_l_b(2048);\nData mic_r_a(2048);\nData mic_r_b(2048);\nData peak_age(2048);\nData peak_hold(2048);\nData peak_level(2048);\nData cut_l(2048);\nData cut_r(2048);\nHistory write_bank(0);\n\n// in1/2 mic L complex; in3/4 mic R complex; in5/6 reference L;\n// in7/8 reference R; in9 bin index; health is a named message Param.\n// Keep the Param default at zero: the no-input state is invalid and muted.\n// Two sample-data banks preserve the complete prior spectral frame while\n// the current frame is written in bin order.\n\nbin = floor(in9 + 0.5);\nif (bin < 0) { bin = 0; }\nif (bin > 2047) { bin = 2047; }\nif (bin < 0.5) { write_bank = 1 - write_bank; }\n\n// Health is a level checked for every spectral-bin sample, so invalid state\n// continuously clears history and never depends on a message edge.\nref_power = 0.5 * (in5 * in5 + in6 * in6 + in7 * in7 + in8 * in8);\nmic_l_power = in1 * in1 + in2 * in2;\nmic_r_power = in3 * in3 + in4 * in4;\n\nprev_ref = 0;\nprev_ref_m2 = 0; prev_ref_m1 = 0; prev_ref_p1 = 0; prev_ref_p2 = 0;\nprev_ref_m3 = 0; prev_ref_m4 = 0; prev_ref_m5 = 0; prev_ref_m6 = 0;\nprev_ref_m7 = 0; prev_ref_m8 = 0; prev_ref_p3 = 0; prev_ref_p4 = 0;\nprev_ref_p5 = 0; prev_ref_p6 = 0; prev_ref_p7 = 0; prev_ref_p8 = 0;\nprev_mic_l = 0; prev_mic_r = 0;\nprev_mic_l_m2 = 0; prev_mic_l_m1 = 0; prev_mic_l_p1 = 0; prev_mic_l_p2 = 0;\nprev_mic_r_m2 = 0; prev_mic_r_m1 = 0; prev_mic_r_p1 = 0; prev_mic_r_p2 = 0;\nprev_mic_l_m4 = 0; prev_mic_l_m5 = 0; prev_mic_l_m6 = 0;\nprev_mic_l_m7 = 0; prev_mic_l_m8 = 0; prev_mic_l_p4 = 0;\nprev_mic_l_p5 = 0; prev_mic_l_p6 = 0; prev_mic_l_p7 = 0; prev_mic_l_p8 = 0;\nprev_mic_r_m4 = 0; prev_mic_r_m5 = 0; prev_mic_r_m6 = 0;\nprev_mic_r_m7 = 0; prev_mic_r_m8 = 0; prev_mic_r_p4 = 0;\nprev_mic_r_p5 = 0; prev_mic_r_p6 = 0; prev_mic_r_p7 = 0; prev_mic_r_p8 = 0;\n\nif (health > 0.5) {\n    if (write_bank < 0.5) {\n        prev_ref = peek(ref_b, bin);\n        prev_ref_m2 = peek(ref_b, bin - 2); prev_ref_m1 = peek(ref_b, bin - 1);\n        prev_ref_p1 = peek(ref_b, bin + 1); prev_ref_p2 = peek(ref_b, bin + 2);\n        prev_ref_m3 = peek(ref_b, bin - 3); prev_ref_m4 = peek(ref_b, bin - 4);\n        prev_ref_m5 = peek(ref_b, bin - 5); prev_ref_m6 = peek(ref_b, bin - 6);\n        prev_ref_m7 = peek(ref_b, bin - 7); prev_ref_m8 = peek(ref_b, bin - 8);\n        prev_ref_p3 = peek(ref_b, bin + 3); prev_ref_p4 = peek(ref_b, bin + 4);\n        prev_ref_p5 = peek(ref_b, bin + 5); prev_ref_p6 = peek(ref_b, bin + 6);\n        prev_ref_p7 = peek(ref_b, bin + 7); prev_ref_p8 = peek(ref_b, bin + 8);\n        prev_mic_l = peek(mic_l_b, bin); prev_mic_r = peek(mic_r_b, bin);\n        prev_mic_l_m2 = peek(mic_l_b, bin - 2); prev_mic_l_m1 = peek(mic_l_b, bin - 1);\n        prev_mic_l_p1 = peek(mic_l_b, bin + 1); prev_mic_l_p2 = peek(mic_l_b, bin + 2);\n        prev_mic_r_m2 = peek(mic_r_b, bin - 2); prev_mic_r_m1 = peek(mic_r_b, bin - 1);\n        prev_mic_r_p1 = peek(mic_r_b, bin + 1); prev_mic_r_p2 = peek(mic_r_b, bin + 2);\n        prev_mic_l_m4 = peek(mic_l_b, bin - 4); prev_mic_l_m5 = peek(mic_l_b, bin - 5);\n        prev_mic_l_m6 = peek(mic_l_b, bin - 6); prev_mic_l_m7 = peek(mic_l_b, bin - 7);\n        prev_mic_l_m8 = peek(mic_l_b, bin - 8); prev_mic_l_p4 = peek(mic_l_b, bin + 4);\n        prev_mic_l_p5 = peek(mic_l_b, bin + 5); prev_mic_l_p6 = peek(mic_l_b, bin + 6);\n        prev_mic_l_p7 = peek(mic_l_b, bin + 7); prev_mic_l_p8 = peek(mic_l_b, bin + 8);\n        prev_mic_r_m4 = peek(mic_r_b, bin - 4); prev_mic_r_m5 = peek(mic_r_b, bin - 5);\n        prev_mic_r_m6 = peek(mic_r_b, bin - 6); prev_mic_r_m7 = peek(mic_r_b, bin - 7);\n        prev_mic_r_m8 = peek(mic_r_b, bin - 8); prev_mic_r_p4 = peek(mic_r_b, bin + 4);\n        prev_mic_r_p5 = peek(mic_r_b, bin + 5); prev_mic_r_p6 = peek(mic_r_b, bin + 6);\n        prev_mic_r_p7 = peek(mic_r_b, bin + 7); prev_mic_r_p8 = peek(mic_r_b, bin + 8);\n        poke(ref_a, ref_power, bin); poke(mic_l_a, mic_l_power, bin); poke(mic_r_a, mic_r_power, bin);\n    } else {\n        prev_ref = peek(ref_a, bin);\n        prev_ref_m2 = peek(ref_a, bin - 2); prev_ref_m1 = peek(ref_a, bin - 1);\n        prev_ref_p1 = peek(ref_a, bin + 1); prev_ref_p2 = peek(ref_a, bin + 2);\n        prev_ref_m3 = peek(ref_a, bin - 3); prev_ref_m4 = peek(ref_a, bin - 4);\n        prev_ref_m5 = peek(ref_a, bin - 5); prev_ref_m6 = peek(ref_a, bin - 6);\n        prev_ref_m7 = peek(ref_a, bin - 7); prev_ref_m8 = peek(ref_a, bin - 8);\n        prev_ref_p3 = peek(ref_a, bin + 3); prev_ref_p4 = peek(ref_a, bin + 4);\n        prev_ref_p5 = peek(ref_a, bin + 5); prev_ref_p6 = peek(ref_a, bin + 6);\n        prev_ref_p7 = peek(ref_a, bin + 7); prev_ref_p8 = peek(ref_a, bin + 8);\n        prev_mic_l = peek(mic_l_a, bin); prev_mic_r = peek(mic_r_a, bin);\n        prev_mic_l_m2 = peek(mic_l_a, bin - 2); prev_mic_l_m1 = peek(mic_l_a, bin - 1);\n        prev_mic_l_p1 = peek(mic_l_a, bin + 1); prev_mic_l_p2 = peek(mic_l_a, bin + 2);\n        prev_mic_r_m2 = peek(mic_r_a, bin - 2); prev_mic_r_m1 = peek(mic_r_a, bin - 1);\n        prev_mic_r_p1 = peek(mic_r_a, bin + 1); prev_mic_r_p2 = peek(mic_r_a, bin + 2);\n        prev_mic_l_m4 = peek(mic_l_a, bin - 4); prev_mic_l_m5 = peek(mic_l_a, bin - 5);\n        prev_mic_l_m6 = peek(mic_l_a, bin - 6); prev_mic_l_m7 = peek(mic_l_a, bin - 7);\n        prev_mic_l_m8 = peek(mic_l_a, bin - 8); prev_mic_l_p4 = peek(mic_l_a, bin + 4);\n        prev_mic_l_p5 = peek(mic_l_a, bin + 5); prev_mic_l_p6 = peek(mic_l_a, bin + 6);\n        prev_mic_l_p7 = peek(mic_l_a, bin + 7); prev_mic_l_p8 = peek(mic_l_a, bin + 8);\n        prev_mic_r_m4 = peek(mic_r_a, bin - 4); prev_mic_r_m5 = peek(mic_r_a, bin - 5);\n        prev_mic_r_m6 = peek(mic_r_a, bin - 6); prev_mic_r_m7 = peek(mic_r_a, bin - 7);\n        prev_mic_r_m8 = peek(mic_r_a, bin - 8); prev_mic_r_p4 = peek(mic_r_a, bin + 4);\n        prev_mic_r_p5 = peek(mic_r_a, bin + 5); prev_mic_r_p6 = peek(mic_r_a, bin + 6);\n        prev_mic_r_p7 = peek(mic_r_a, bin + 7); prev_mic_r_p8 = peek(mic_r_a, bin + 8);\n        poke(ref_b, ref_power, bin); poke(mic_l_b, mic_l_power, bin); poke(mic_r_b, mic_r_power, bin);\n    }\n\n    ref_local_peak = max(prev_ref_m2, max(prev_ref_m1, max(prev_ref, max(prev_ref_p1, prev_ref_p2))));\n    ref_distance = 2;\n    if (prev_ref_m1 >= ref_local_peak) { ref_distance = 1; }\n    if (prev_ref >= ref_local_peak) { ref_distance = 0; }\n    if (prev_ref_p1 >= ref_local_peak) { ref_distance = 1; }\n    neighborhood_weight = (3 - ref_distance) / 3;\n    ref_background = (prev_ref_m8 + prev_ref_m7 + prev_ref_m6 + prev_ref_m5 + prev_ref_m4 + prev_ref_m3 + prev_ref_p3 + prev_ref_p4 + prev_ref_p5 + prev_ref_p6 + prev_ref_p7 + prev_ref_p8) / 12;\n    near_ref_peak = 0;\n    if (bin > 8 && bin < 2039 && ref_local_peak > max(ref_background * 15.8489, 1e-12) && ref_power >= max(ref_local_peak * 0.01, 1e-12)) { near_ref_peak = 1; }\n\n    prior_age = peek(peak_age, bin);\n    age_now = 0;\n    if (near_ref_peak > 0.5) { age_now = min(prior_age + 1, 15); }\n    prior_hold = peek(peak_hold, bin);\n    hold_now = max(prior_hold - 1, 0);\n    if (age_now >= 15) { hold_now = 6; }\n    poke(peak_age, age_now, bin); poke(peak_hold, hold_now, bin);\n\n    prior_level = peek(peak_level, bin);\n    level_now = 0;\n    if (age_now >= 15) { level_now = max(prior_level, ref_power); }\n    else if (hold_now > 0) { level_now = prior_level; }\n    poke(peak_level, level_now, bin);\n\n    mic_l_local_peak = max(prev_mic_l_m2, max(prev_mic_l_m1, max(prev_mic_l, max(prev_mic_l_p1, prev_mic_l_p2))));\n    mic_r_local_peak = max(prev_mic_r_m2, max(prev_mic_r_m1, max(prev_mic_r, max(prev_mic_r_p1, prev_mic_r_p2))));\n    mic_l_background = (prev_mic_l_m8 + prev_mic_l_m7 + prev_mic_l_m6 + prev_mic_l_m5 + prev_mic_l_m4 + prev_mic_l_p4 + prev_mic_l_p5 + prev_mic_l_p6 + prev_mic_l_p7 + prev_mic_l_p8) / 10;\n    mic_r_background = (prev_mic_r_m8 + prev_mic_r_m7 + prev_mic_r_m6 + prev_mic_r_m5 + prev_mic_r_m4 + prev_mic_r_p4 + prev_mic_r_p5 + prev_mic_r_p6 + prev_mic_r_p7 + prev_mic_r_p8) / 10;\n    active_peak = 0;\n    if (age_now >= 15 || hold_now > 0) { active_peak = 1; }\n\n    match_l = 0; match_r = 0;\n    if (active_peak > 0.5 && level_now > 1e-12 && mic_l_power >= max(level_now * 1e-4, 1e-12) && mic_l_power >= max(max(mic_l_local_peak * 0.01, mic_l_background * 15.8489), 1e-12)) { match_l = 1; }\n    if (active_peak > 0.5 && level_now > 1e-12 && mic_r_power >= max(level_now * 1e-4, 1e-12) && mic_r_power >= max(max(mic_r_local_peak * 0.01, mic_r_background * 15.8489), 1e-12)) { match_r = 1; }\n\n    transient_l = 1; transient_r = 1; excess_l = 1; excess_r = 1;\n    transient_db_l = 4.342944819 * log((mic_l_power + 1e-20) / (prev_mic_l + 1e-20));\n    transient_db_r = 4.342944819 * log((mic_r_power + 1e-20) / (prev_mic_r + 1e-20));\n    excess_db_l = 4.342944819 * log((mic_l_power + 1e-20) / (level_now + 1e-20));\n    excess_db_r = 4.342944819 * log((mic_r_power + 1e-20) / (level_now + 1e-20));\n    if (transient_db_l > 6) { transient_l = max(0, 1 - (transient_db_l - 6) / 12); }\n    if (transient_db_r > 6) { transient_r = max(0, 1 - (transient_db_r - 6) / 12); }\n    if (excess_db_l > 6) { excess_l = max(0, 1 - (excess_db_l - 6) / 12); }\n    if (excess_db_r > 6) { excess_r = max(0, 1 - (excess_db_r - 6) / 12); }\n\n    target_l = 0; target_r = 0;\n    if (match_l > 0.5) { target_l = 24 * neighborhood_weight * min(transient_l, excess_l); }\n    if (match_r > 0.5) { target_r = 24 * neighborhood_weight * min(transient_r, excess_r); }\n    prior_cut_l = peek(cut_l, bin); prior_cut_r = peek(cut_r, bin);\n    next_cut_l = target_l + (prior_cut_l - target_l) * 0.6526810763;\n    next_cut_r = target_r + (prior_cut_r - target_r) * 0.6526810763;\n    if (target_l <= prior_cut_l) { next_cut_l = target_l + (prior_cut_l - target_l) * 0.8988252315; }\n    if (target_r <= prior_cut_r) { next_cut_r = target_r + (prior_cut_r - target_r) * 0.8988252315; }\n    next_cut_l = min(max(next_cut_l, 0), 24); next_cut_r = min(max(next_cut_r, 0), 24);\n    if (next_cut_l > next_cut_r + 12) { next_cut_l = next_cut_r + 12; }\n    if (next_cut_r > next_cut_l + 12) { next_cut_r = next_cut_l + 12; }\n    poke(cut_l, next_cut_l, bin); poke(cut_r, next_cut_r, bin);\n\n    gain_l = exp(-0.11512925465 * next_cut_l);\n    gain_r = exp(-0.11512925465 * next_cut_r);\n    out1 = in1 * gain_l; out2 = in2 * gain_l;\n    out3 = in3 * gain_r; out4 = in4 * gain_r;\n} else {\n    poke(ref_a, 0, bin); poke(ref_b, 0, bin);\n    poke(mic_l_a, 0, bin); poke(mic_l_b, 0, bin);\n    poke(mic_r_a, 0, bin); poke(mic_r_b, 0, bin);\n    poke(peak_age, 0, bin); poke(peak_hold, 0, bin); poke(peak_level, 0, bin);\n    poke(cut_l, 0, bin); poke(cut_r, 0, bin);\n    out1 = 0; out2 = 0; out3 = 0; out4 = 0;\n}",
+          "fontface": 0,
+          "fontname": "Lato",
+          "fontsize": 12.0
+        }
+      }
+    ],
+    "lines": [
+      {
+        "patchline": {
+          "source": [
+            "mask-in-1",
+            0
+          ],
+          "destination": [
+            "mask-code",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-in-2",
+            0
+          ],
+          "destination": [
+            "mask-code",
+            1
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-in-3",
+            0
+          ],
+          "destination": [
+            "mask-code",
+            2
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-in-4",
+            0
+          ],
+          "destination": [
+            "mask-code",
+            3
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-in-5",
+            0
+          ],
+          "destination": [
+            "mask-code",
+            4
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-in-6",
+            0
+          ],
+          "destination": [
+            "mask-code",
+            5
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-in-7",
+            0
+          ],
+          "destination": [
+            "mask-code",
+            6
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-in-8",
+            0
+          ],
+          "destination": [
+            "mask-code",
+            7
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-in-9",
+            0
+          ],
+          "destination": [
+            "mask-code",
+            8
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-code",
+            0
+          ],
+          "destination": [
+            "mask-out-1",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-code",
+            1
+          ],
+          "destination": [
+            "mask-out-2",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-code",
+            2
+          ],
+          "destination": [
+            "mask-out-3",
+            0
+          ]
+        }
+      },
+      {
+        "patchline": {
+          "source": [
+            "mask-code",
+            3
+          ],
+          "destination": [
+            "mask-out-4",
+            0
+          ]
+        }
+      }
+    ]
+  }
+}
